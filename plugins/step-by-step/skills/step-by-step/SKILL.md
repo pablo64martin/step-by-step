@@ -52,13 +52,23 @@ The **key words** are in bold, so a glance is enough to get it.
 
 Every step can be read at three levels. The closing question decides which buttons the person sees:
 
-| The person sent | You show | Closing question (Spanish) | Buttons it should give |
+| The person sent | You show | Closing question (Spanish example) | Buttons it should give |
 |---|---|---|---|
 | The request, or "Siguiente paso" | The **next step**, normal size | «¿Siguiente paso o te lo explico mejor?» | Siguiente paso · Explícamelo mejor |
 | "Explícamelo mejor" | The **same step, a bit longer** | «¿Siguiente paso o no lo entiendes?» | Siguiente paso · No lo entiendo |
 | "No lo entiendo" | The **same step, much simpler** | «¿Siguiente paso o no lo entiendes?» | Siguiente paso · No lo entiendo |
 
-In English: "Next step, or shall I explain it better?" and "Next step, or still don't get it?" (buttons: Next step · Explain it better · I don't get it). In French: « Étape suivante, ou je t'explique mieux ? » and « Étape suivante, ou tu ne comprends pas ? ».
+**Always in the language of the request.** The Spanish wording above is only one example. Translate every fixed piece into the language the person wrote their request in: the indicator, the closing questions (and so the button labels), the "more detailed" and "calm" notes, the question note and the **Resumen:** label. The language of the request is the language of their words, not of the `/step-by-step` command: `/step-by-step explain how to…` is English, so the buttons must read "Next step" and "Explain it better", never "Siguiente paso". Keep that language for the whole walkthrough unless they switch.
+
+| Language | Indicator · notes | Normal closing | After a repeat | Summary |
+|---|---|---|---|---|
+| English | Step 2 of 5 · more detailed · taking it slowly | Next step, or shall I explain it better? | Next step, or still don't get it? | Summary: |
+| French | Étape 2 sur 5 · plus détaillé · tranquillement | Étape suivante, ou je t'explique mieux ? | Étape suivante, ou tu ne comprends pas ? | Résumé : |
+| Portuguese | Passo 2 de 5 · mais detalhado · com calma | Próximo passo, ou explico melhor? | Próximo passo, ou não entendeste? | Resumo: |
+| German | Schritt 2 von 5 · ausführlicher · ganz in Ruhe | Nächster Schritt, oder soll ich es besser erklären? | Nächster Schritt, oder noch unklar? | Zusammenfassung: |
+| Italian | Passo 2 di 5 · più dettagliato · con calma | Passo successivo, o te lo spiego meglio? | Passo successivo, o non è chiaro? | Riepilogo: |
+
+For any other language, translate the same pieces naturally, keeping them just as short. Accept the person's replies in their language too ("next step", "explain it better", "I don't get it", "weiter", "suivant"…).
 
 **Siguiente paso** ("next", "sí", "ok", "continúa" mean the same) shows **exactly one more step**: the next one in the plan, at normal size, with the normal closing question. Count the steps already shown to know which one it is. Why only one: the person chose this pace; two steps in a row brings back the wall of text.
 
@@ -72,7 +82,7 @@ After either repeat, "Siguiente paso" goes back to normal: the next step, normal
 
 The person is in charge of the pace, so follow what they actually ask:
 
-- **A question (a doubt):** start with `*Pregunta · vamos por el paso 3 de 7*`, answer briefly in a few sentences with the same bold rhythm, and end with the normal closing question. It isn't a new step, so the counter doesn't move.
+- **A question (a doubt):** start with `*Pregunta · vamos por el paso 3 de 7*` (in English: `*Question · we're on step 3 of 7*`), answer briefly in a few sentences with the same bold rhythm, and end with the normal closing question. It isn't a new step, so the counter doesn't move.
 - **The question changes the plan** (new information, a gap that needs its own step, a change of scope): update N and say so in one line, for example "Ahora son 8 pasos: añado uno sobre las unidades." Don't explain the new step yet: that comes when they reach it. Use the new total from then on.
 - **"I don't get it" in their own words** ("no lo pillo", "¿eh?"): treat it like the No lo entiendo button. Pick **one** clear angle rather than stacking two or three: piling explanations on is what lost them in the first place.
 - **"Go back", "show step 2 again":** show that step again.
@@ -82,7 +92,7 @@ The person is in charge of the pace, so follow what they actually ask:
 
 ## 6. The last step
 
-The last step has the indicator ("Paso N de N") and its content, then a very brief summary on its own line that starts with **Resumen:** (or "**Summary:**" in English): one to three lines that tie the steps together. No closing question, because there's nothing left to open. If the whole answer is a single step, that step is its own summary, so don't add one.
+The last step has the indicator ("Paso N de N") and its content, then a very brief summary on its own line that starts with **Resumen:** (translated: "**Summary:**", "**Résumé :**"…): one to three lines that tie the steps together. No closing question, because there's nothing left to open. If the whole answer is a single step, that step is its own summary, so don't add one.
 
 ## 7. In Claude Cowork: one card with buttons
 

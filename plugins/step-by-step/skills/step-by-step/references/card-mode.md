@@ -19,18 +19,18 @@ Use this mode only when you are in Cowork (your instructions or environment say 
 
 One card holds **up to 10 steps**. That's already 30 short texts, and more makes the first answer slow and the card heavy.
 
-If the plan has more than 10 steps, split it into **parts** of at most 10 steps, each part with its own idea ("Parte 1 de 2: preparar el terreno"). The indicator counts within the whole plan ("Paso 12 de 18"), so the person always knows where they are. On the last step of a part, instead of "Siguiente paso", the card shows a line: «Escribe *siguiente parte* en el chat para continuar.» When they do, write the next part's card the same way.
+If the plan has more than 10 steps, split it into **parts** of at most 10 steps, each part with its own idea ("Parte 1 de 2: preparar el terreno"). The indicator counts within the whole plan ("Paso 12 de 18"), so the person always knows where they are. On the last step of a part, instead of "Siguiente paso", the card shows a line in the person's language: «Escribe *siguiente parte* en el chat para continuar.» or "Type *next part* in the chat to continue." When they do, write the next part's card the same way.
 
 ## Around the card
 
-- **Before the card**, one short line in the chat, such as «Usa los botones de la tarjeta para avanzar a tu ritmo.» Nothing else: the content is in the card.
+- **Before the card**, one short line in the chat, in the person's language, such as «Usa los botones de la tarjeta para avanzar a tu ritmo.» or "Use the card's buttons to go at your own pace." Nothing else: the content is in the card.
 - **A question typed in the chat** while they use the card: answer it in chat text, short, with the same bold rhythm, starting with `*Pregunta*`. Don't write a new card for a question. End with «Sigue con la tarjeta cuando quieras.»
 - **"Dámelo todo"**: answer in plain chat text with every step, compact, and no card.
 - **A plan change** that adds steps: say so in one line and write a new card with the updated plan, starting at the step they were on.
 
 ## The card
 
-Fill in the `steps` array and the labels in the person's language, and keep everything else as it is. Each step is `[normal, más detallado, con calma]`, each an HTML string with `<p>`, `<ul><li>` and `<b>` only. Use the template's ids and class names as given.
+Fill in the `steps` array, and translate **every label in `L`** into the language of the request (the table in SKILL.md section 4 has the usual wording). The Spanish labels in the template are only an example: for a request in English, the buttons must read "Next step", "Explain it better" and "I don't get it", and the indicator "Step 3 of 5". Keep everything else as it is. Each step is `[normal, más detallado, con calma]`, each an HTML string with `<p>`, `<ul><li>` and `<b>` only. Use the template's ids and class names as given.
 
 ```html
 <h2 class="sr-only">Explicación paso a paso: TEMA</h2>
