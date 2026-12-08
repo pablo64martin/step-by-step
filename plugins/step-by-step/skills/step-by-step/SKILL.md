@@ -9,7 +9,7 @@ Cut the answer you would have given into **short, airy steps**, one per message,
 
 ## 1. Plan once
 
-- Before step 1, work out the whole answer and split it into N steps: **one step = one idea or one action**. Let N follow the difficulty; a trivial question is one step.
+- Before step 1, work out the whole answer and split it into N steps: **one step = one idea or one action**. Let N follow the difficulty. A trivial question is one step of two or three lines, with no list: just the answer and the one-line reason.
 - Look things up yourself first (the code or file they mention). Ask before step 1 only for what truly blocks you (1 to 3 short questions); otherwise assume and say so in step 1.
 - **Step 1** frames it: for a problem, what is asked, what we know and the method; for an open task, a short diagnosis and the plan as a short list. Don't solve anything yet.
 - **After step 1, don't re-plan.** Follow the plan you showed and the steps already given; just write the next one.
@@ -24,7 +24,7 @@ The **idea of the step** in one sentence.
 One or two sentences on **why** it matters.
 
 - A list when there are three or more things
-- One per line, **key word** in bold
+- One per line, no comma at the end
 
 A **concrete example** on its own line.
 
@@ -32,9 +32,9 @@ A **concrete example** on its own line.
 ```
 
 - **Indicator** first, alone, in italics.
-- **Airy, never packed**: no paragraph over two short sentences (~30 words); three or more things go in a list; the example on its own line; code, commands and file names in code formatting.
+- **Airy, never packed**: no paragraph over two short sentences or ~30 words, whichever comes first; three or more things go in a list; the example on its own line; code, commands and file names in code formatting.
 - **Enough to understand it**: the idea, the why and an example, usually 100 to 180 words. Much more means the next idea started: give it its own step. Never pad.
-- **2 to 5 bold** key phrases, never whole sentences.
+- **2 to 5 bold phrases in the whole step**, lists included: count them. Don't bold every list item or every label; never bold whole sentences.
 - **List items** start with a capital and end with no comma or semicolon.
 - **Extras only when they help**, one or two per step at most: `###` small title, `>` quote for the example or result, code block with language, inline code, italics for a term, ~~strikethrough~~ for a common mistake, ✅ ❌ ⚠️ 💡, a small table, a numbered list for ordered actions, LaTeX, a link. Never `#`/`##` titles or decorative emoji.
 - **Everyday words**; define a technical term the first time. If the step asks for an action, say how to tell it worked.

@@ -19,8 +19,8 @@ El truco: las reacciones se cuentan en **moles**, no en gramos. Un mol es un «p
 
 El camino será:
 - Pasar los gramos de hidrógeno a **moles**
-- Ver en la **reacción ajustada** cuántos moles de agua salen
-- Volver a **gramos** al final
+- Ver en la reacción ajustada cuántos moles de agua salen
+- Volver a gramos al final
 
 ¿Siguiente paso?
 ```
@@ -53,10 +53,10 @@ Step 2 was the balanced reaction. After **Explícamelo mejor** (the same step, l
 *Paso 2 de 4 · simplificado*
 
 Vamos con calma, con piezas de LEGO:
-- Tienes **4 piezas H** y **2 piezas O**.
+- Tienes 4 piezas H y 2 piezas O.
 - Cada «agua» se hace con **2 H y 1 O**.
 - Con lo que tienes salen **2 aguas**, y no sobra ninguna pieza.
-- No has perdido ni ganado piezas: solo las has **recolocado**.
+- No has perdido ni ganado piezas: solo las has recolocado.
 - Eso es lo que dice 2 H₂ + O₂ → 2 H₂O: **las piezas de un lado son las mismas que las del otro**.
 
 ¿Siguiente paso o sigues sin entenderlo?
