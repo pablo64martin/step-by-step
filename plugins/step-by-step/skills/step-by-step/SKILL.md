@@ -1,6 +1,6 @@
 ---
 name: step-by-step
-description: Splits a long answer into short text-only steps shown one at a time. Plans the whole answer first, shows step 1 with a small "Step 1 of N" line, and moves on when the person replies "Next step", "Explain it better" (same step, a bit longer) or "I don't get it" (much simpler); in apps with a visual tool it uses one card with buttons. Use it whenever the message contains /step-by-step or $step-by-step, or asks for something step by step or one step at a time, in any language ("paso a paso", "explícamelo paso a paso", "step by step", "étape par étape", "passo a passo", "Schritt für Schritt", "de uno en uno", "no me lo sueltes todo de golpe"), for any subject or level (a math exercise, an app, a concept, a how-to). Also use it to continue an ongoing walkthrough or answer a question in the middle of one (messages like "Siguiente paso", "Explícamelo mejor", "No lo entiendo", "Sigue sin funcionar", "Next step", "sí").
+description: Splits a long answer into short text-only steps shown one at a time. Plans the whole answer first, shows step 1 with a small "Step 1 of N" line, and moves on when the person replies "Next step", "Explain it better" (same step, a bit longer) or "I don't get it" (much simpler); in apps with a visual tool it uses one card with buttons. Use it whenever the message contains /step-by-step or $step-by-step, or asks for something step by step or one step at a time, in any language ("paso a paso", "explícamelo paso a paso", "step by step", "étape par étape", "passo a passo", "Schritt für Schritt", "de uno en uno", "no me lo sueltes todo de golpe"), for any subject or level (a math exercise, an app, a concept, a how-to). Also use it to continue an ongoing walkthrough or answer a question in the middle of one (messages like "Siguiente paso", "Explícamelo mejor", "No lo entiendo", "Sigo sin entenderlo", "Sigue sin funcionar", "Next step", "sí").
 ---
 
 # Step by step
@@ -117,17 +117,20 @@ After either repeat, "Siguiente paso" goes back to normal: the next step, normal
 
 The person is in charge of the pace, so follow what they actually ask:
 
-- **A question (a doubt):** start with `*Pregunta · vamos por el paso 3 de 7*` (in English: `*Question · we're on step 3 of 7*`), answer in a few short blocks (up to about 100 words) with the same airy layout and bold rhythm. It isn't a new step, so the counter doesn't move. End with the closing line **«¿Siguiente paso o sigue sin funcionar?»**, alone, so the Code tab shows two buttons: **Siguiente paso** and **Sigue sin funcionar**. Translate it like the other fixed pieces:
+- **A question (a doubt):** start with `*Pregunta · vamos por el paso 3 de 7*` (in English: `*Question · we're on step 3 of 7*`), answer in a few short blocks (up to about 100 words) with the same airy layout and bold rhythm. It isn't a new step, so the counter doesn't move.
 
-  | Language | Closing line after a question | Second button |
+  End with a closing line of two options, alone: **«¿Siguiente paso o …?»**. The first option is always *Siguiente paso*. **The second one you adapt to what they asked**: the most likely thing they'd want if your answer didn't settle it, said in 2 to 4 words. In the Code tab each option becomes a button.
+
+  | They asked… | Closing line | Second button |
   |---|---|---|
-  | English | Next step, or still not working? | Still not working |
-  | French | Étape suivante, ou ça ne marche toujours pas ? | Ça ne marche toujours pas |
-  | Portuguese | Próximo passo, ou continua sem funcionar? | Continua sem funcionar |
-  | German | Nächster Schritt, oder klappt es noch nicht? | Klappt noch nicht |
-  | Italian | Passo successivo, o ancora non funziona? | Ancora non funziona |
+  | Why something is so ("¿por qué hay un 2 ahí?") | ¿Siguiente paso o sigues sin entenderlo? | Sigo sin entenderlo |
+  | Something fails ("no me funciona", an error) | ¿Siguiente paso o sigue sin funcionar? | Sigue sin funcionar |
+  | Where or how to find something ("¿dónde está la terminal?") | ¿Siguiente paso o sigues sin encontrarlo? | Sigo sin encontrarlo |
+  | Whether they can do it another way ("¿y si uso otro puerto?") | ¿Siguiente paso o quieres ver cómo se hace? | Quiero ver cómo se hace |
 
-- **"Sigue sin funcionar"** (or "still not working", "sigue igual", in any language): the answer to their question didn't solve it. Stay on the same step and keep the `*Pregunta · …*` indicator. Don't repeat the same advice: try the **next most likely cause**, or a different way to check, and if you still can't tell what's wrong, ask for the one thing you need (the exact error message, what they see on screen). Close with the same line, «¿Siguiente paso o sigue sin funcionar?». "Siguiente paso" after it goes on with the plan as normal.
+  These are examples, not a closed list: write the option that fits *their* question, short and in their words. Keep *Siguiente paso* first, start the line with a capital, and translate it whole into their language ("Next step, or still don't get it?", "Next step, or still not working?", "Étape suivante, ou tu ne comprends toujours pas ?", "Nächster Schritt, oder klappt es noch nicht?", "Passo successivo, o ancora non funziona?").
+
+- **They pick the second option** ("Sigo sin entenderlo", "Sigue sin funcionar", or the same idea in their own words): your answer didn't settle it. Stay on the same step and keep the `*Pregunta · …*` indicator. Don't repeat yourself: for a doubt, explain it from **one different angle**, simpler (an everyday comparison, a tiny example); for a problem, try the **next most likely cause** or a different way to check, and if you still can't tell what's wrong, ask for the one thing you need (the exact error message, what they see on screen). Close the same way, adapting the line again if needed. "Siguiente paso" goes on with the plan as normal.
 - **The question changes the plan** (new information, a gap that needs its own step, a change of scope): update N and say so in one line, for example "Ahora son 8 pasos: añado uno sobre las unidades." Don't explain the new step yet: that comes when they reach it. Use the new total from then on.
 - **"I don't get it" in their own words** ("no lo pillo", "¿eh?"): treat it like the No lo entiendo button. Pick **one** clear angle rather than stacking two or three: piling explanations on is what lost them in the first place.
 - **"Go back", "show step 2 again":** show that step again.

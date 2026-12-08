@@ -4,7 +4,7 @@ A skill for Claude and OpenAI Codex that walks the user through any explanation,
 
 - Plans the whole answer first, then shows only step 1 with a small *Step 1 of N* line.
 - Airy written steps: short blocks, lists and **bold**, plus quotes, small titles, code blocks, emoji or a small table only when they help. No diagrams or widgets.
-- Each step ends with a short **Next step?** line (in the language of the request), which the Claude desktop app turns into a reply button. The person replies **Next step**, **Explain it better** (the same step, a bit longer) or **I don't get it** (a much simpler, calmer version). After a question in the middle, the line is **Next step, or still not working?**, which adds a **Still not working** button. Where the app can show visuals (Cowork, Claude chat), one card holds every step with white buttons.
+- Each step ends with a short **Next step?** line (in the language of the request), which the Claude desktop app turns into a reply button. The person replies **Next step**, **Explain it better** (the same step, a bit longer) or **I don't get it** (a much simpler, calmer version). After a question in the middle, the line adds a second option adapted to the question, such as **Next step, or still don't get it?** or **Next step, or still not working?**. Where the app can show visuals (Cowork, Claude chat), one card holds every step with white buttons.
 - Questions in the middle get a short answer without advancing; the last step ends with a brief summary.
 - Works for any subject, level and language. Instructions are in English; Claude answers in the user's language.
 
