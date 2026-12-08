@@ -10,12 +10,22 @@ A Claude skill that walks the user through any explanation, solution or plan **o
 
 ## Install
 
-- **Claude Code:** copy the `step-by-step/` folder (without `evals/`) to `~/.claude/skills/`.
-- **claude.ai:** Customize → Skills → + → Create skill → Upload a skill, and choose `step-by-step.skill` (rename it to `.zip` if asked).
+This repository is a plugin marketplace with one plugin, `step-by-step`, that bundles the skill. Installed this way, updates arrive on their own when the repository changes.
+
+- **Claude Cowork / Claude Desktop:** Customize → Plugins → Add marketplace → `pablo64martin/step-by-step`, install `step-by-step`, and turn on *Sync automatically*.
+- **Claude Code:**
+
+  ```
+  /plugin install step-by-step --marketplace pablo64martin/step-by-step
+  ```
+
+- **claude.ai (manual upload):** Customize → Skills → + → Create skill → Upload a skill, and choose `step-by-step.skill` (rename it to `.zip` if asked). This copy doesn't update itself.
 
 ## Contents
 
-- `step-by-step/SKILL.md` – main instructions
-- `step-by-step/references/examples.md` – short examples of the format
-- `step-by-step/evals/` – 17 test cases (runnable with `claude plugin eval`)
-- `step-by-step.skill` – packaged skill
+- `.claude-plugin/marketplace.json` – the marketplace
+- `plugins/step-by-step/.claude-plugin/plugin.json` – the plugin
+- `plugins/step-by-step/skills/step-by-step/SKILL.md` – the skill's instructions
+- `plugins/step-by-step/skills/step-by-step/references/examples.md` – short examples of the format
+- `plugins/step-by-step/skills/step-by-step/evals/` – 17 test cases (runnable with `claude plugin eval`)
+- `step-by-step.skill` – packaged skill for manual upload

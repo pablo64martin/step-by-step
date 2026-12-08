@@ -1,0 +1,14 @@
+{
+  "name": "step-by-step",
+  "description": "Explanations one short step at a time",
+  "owner": {
+    "name": "pablo64martin"
+  },
+  "plugins": [
+    {
+      "name": "step-by-step",
+      "source": "./plugins/step-by-step",
+      "description": "Splits a long answer into short text-only steps, shown one at a time, with Next step / Explain it better / I don't get it replies."
+    }
+  ]
+}
