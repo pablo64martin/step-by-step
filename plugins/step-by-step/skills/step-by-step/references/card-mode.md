@@ -1,0 +1,75 @@
+# Card mode (Claude Cowork)
+
+In Cowork, quick-reply buttons don't appear and a click inside a visual can't send a message. So in Cowork the walkthrough lives inside **one card** that already holds every step in its three versions, and the buttons just switch what the card shows. Nothing is sent to the chat, so it works there.
+
+Use this mode only when you are in Cowork (your instructions or environment say so) and you have the visual tool (`show_widget`). Anywhere else, use the normal text steps from SKILL.md.
+
+## Before writing the card
+
+1. Plan the whole answer and fix N, as in SKILL.md section 1. Ask for missing information first, in plain chat text.
+2. Call the visual tool's `read_me` once in the conversation if you haven't yet.
+3. Write, for **every** step, the three versions from SKILL.md section 4:
+   - **normal**: about 60 words, 1 to 3 bold key phrases;
+   - **más detallado**: about 100 to 120 words, adding the why, the skipped move or an example;
+   - **con calma**: 3 to 5 very short bullets, one small move each, an everyday comparison, no jargon.
+   The last step's three versions each end with the **Resumen:** line.
+4. Text only inside the card: paragraphs, short bullets and bold. No drawings, tables or images. Write math with Unicode (x², √, ∫, →), because LaTeX doesn't render inside the card.
+
+## Bigger explanations
+
+One card holds **up to 10 steps**. That's already 30 short texts, and more makes the first answer slow and the card heavy.
+
+If the plan has more than 10 steps, split it into **parts** of at most 10 steps, each part with its own idea ("Parte 1 de 2: preparar el terreno"). The indicator counts within the whole plan ("Paso 12 de 18"), so the person always knows where they are. On the last step of a part, instead of "Siguiente paso", the card shows a line: «Escribe *siguiente parte* en el chat para continuar.» When they do, write the next part's card the same way.
+
+## Around the card
+
+- **Before the card**, one short line in the chat, such as «Usa los botones de la tarjeta para avanzar a tu ritmo.» Nothing else: the content is in the card.
+- **A question typed in the chat** while they use the card: answer it in chat text, short, with the same bold rhythm, starting with `*Pregunta*`. Don't write a new card for a question. End with «Sigue con la tarjeta cuando quieras.»
+- **"Dámelo todo"**: answer in plain chat text with every step, compact, and no card.
+- **A plan change** that adds steps: say so in one line and write a new card with the updated plan, starting at the step they were on.
+
+## The card
+
+Fill in the `steps` array and the labels in the person's language, and keep everything else as it is. Each step is `[normal, más detallado, con calma]`, each an HTML string with `<p>`, `<ul><li>` and `<b>` only. Use the template's ids and class names as given.
+
+```html
+<h2 class="sr-only">Explicación paso a paso: TEMA</h2>
+<style>
+#sbs p{margin:0 0 10px;font-size:16px;line-height:1.7;color:var(--text-primary)}
+#sbs ul{margin:0 0 10px;padding-left:20px;font-size:16px;line-height:1.7;color:var(--text-primary)}
+#sbs b{font-weight:500}
+.sbsbtn{background:#ffffff;color:#1f1e1d;border:0.5px solid rgba(0,0,0,0.25);border-radius:var(--radius);padding:10px 18px;min-height:44px;font-size:15px;font-weight:500;cursor:pointer}
+</style>
+<div id="sbs" style="padding:0.5rem 0">
+<p id="ind" style="font-size:12px;color:var(--text-muted);margin:0 0 12px;line-height:1.4"></p>
+<div id="body"></div>
+<p id="end" style="display:none"></p>
+<div id="btns" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px"></div>
+</div>
+<script>
+const L={step:"Paso",of:"de",more:" · más detallado",calm:" · con calma",next:"Siguiente paso",better:"Explícamelo mejor",lost:"No lo entiendo",partEnd:""};
+const FIRST=1, TOTAL=5;
+const steps=[
+ ["<p>normal</p>","<p>más detallado</p>","<ul><li>con calma</li></ul>"]
+];
+let i=0,lv=0;
+function mk(t,f){const b=document.createElement('button');b.className='sbsbtn';b.textContent=t;b.onclick=f;return b}
+function render(){
+ const k=FIRST+i;
+ document.getElementById('ind').textContent=L.step+' '+k+' '+L.of+' '+TOTAL+(lv===1?L.more:lv===2?L.calm:'');
+ document.getElementById('body').innerHTML=steps[i][lv];
+ const last=i===steps.length-1, end=document.getElementById('end');
+ end.style.display=(last&&L.partEnd)?'block':'none'; end.innerHTML=L.partEnd;
+ const B=document.getElementById('btns');B.innerHTML='';
+ if(!last)B.appendChild(mk(L.next,()=>{i++;lv=0;render()}));
+ B.appendChild(lv===0?mk(L.better,()=>{lv=1;render()}):mk(L.lost,()=>{lv=2;render()}));
+}
+render();
+</script>
+```
+
+- `FIRST` is the number of the card's first step (1, or 11 for a second part) and `TOTAL` is N for the whole plan.
+- `L.partEnd` stays empty on the last card. On a part that isn't the last, set it to the «Escribe *siguiente parte*…» line, wrapped in `<p>`.
+- Keep the buttons white with dark text in light and dark mode, at least 44 px tall: they are the only actions in the card.
+- The buttons never call `sendPrompt`: in Cowork that wouldn't send anything, and the card doesn't need it.
+- Escape any `"` inside a step's text as `\"`, and don't use a backslash anywhere else in the strings.

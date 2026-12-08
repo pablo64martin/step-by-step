@@ -27,5 +27,6 @@ This repository is a plugin marketplace with one plugin, `step-by-step`, that bu
 - `plugins/step-by-step/.claude-plugin/plugin.json` – the plugin
 - `plugins/step-by-step/skills/step-by-step/SKILL.md` – the skill's instructions
 - `plugins/step-by-step/skills/step-by-step/references/examples.md` – short examples of the format
-- `plugins/step-by-step/skills/step-by-step/evals/` – 17 test cases (runnable with `claude plugin eval`)
+- `plugins/step-by-step/skills/step-by-step/references/card-mode.md` – the one-card mode with buttons used in Claude Cowork
+- `plugins/step-by-step/skills/step-by-step/evals/` – 18 test cases (runnable with `claude plugin eval`)
 - `step-by-step.skill` – packaged skill for manual upload
