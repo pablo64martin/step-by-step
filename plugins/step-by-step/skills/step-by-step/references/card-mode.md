@@ -1,8 +1,8 @@
-# Card mode (Claude Cowork)
+# Card mode (apps without reply buttons)
 
-In Cowork, quick-reply buttons don't appear and a click inside a visual can't send a message. So in Cowork the walkthrough lives inside **one card** that already holds every step in its three versions, and the buttons just switch what the card shows. Nothing is sent to the chat, so it works there.
+In Cowork and the normal Claude chat, quick-reply buttons don't appear and a click inside a visual can't send a message. So there the walkthrough lives inside **one card** that already holds every step in its three versions, and the buttons just switch what the card shows. Nothing is sent to the chat, so it works there.
 
-Use this mode only when you are in Cowork (your instructions or environment say so) and you have the visual tool (`show_widget`). Anywhere else, use the normal text steps from SKILL.md.
+Use this mode when SKILL.md section 7 picks it: you have the visual tool (`show_widget`) and your instructions don't say the app draws reply buttons from a closing question.
 
 ## Before writing the card
 
@@ -71,5 +71,5 @@ render();
 - `FIRST` is the number of the card's first step (1, or 11 for a second part) and `TOTAL` is N for the whole plan.
 - `L.partEnd` stays empty on the last card. On a part that isn't the last, set it to the «Escribe *siguiente parte*…» line, wrapped in `<p>`.
 - Keep the buttons white with dark text in light and dark mode, at least 44 px tall: they are the only actions in the card.
-- The buttons never call `sendPrompt`: in Cowork that wouldn't send anything, and the card doesn't need it.
+- The buttons never call `sendPrompt`: in these apps that wouldn't send anything, and the card doesn't need it.
 - Escape any `"` inside a step's text as `\"`, and don't use a backslash anywhere else in the strings.

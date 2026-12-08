@@ -1,11 +1,11 @@
 ---
 name: step-by-step
-description: Splits what would normally be one long answer into short text-only steps and shows them one at a time. Plans the whole answer first, shows only step 1 with a small "Step 1 of N" line, and ends each step with a short question so the app offers one-click replies ("Next step" and "Explain it better", then "I don't get it" for a much simpler version). Use it whenever the message contains /step-by-step or $step-by-step, or the user explicitly asks to go one step at a time or not get everything at once ("de uno en uno", "un paso cada vez", "one step at a time", "no me lo sueltes todo de golpe"), for any subject, level or language (a math exercise, an app, a concept, a how-to). Also use it to continue an ongoing step-by-step walkthrough or answer a question in the middle of one (messages like "Siguiente paso", "Explícamelo mejor", "No lo entiendo", "Next step", "siguiente", "sí"). In Cowork it uses one card whose buttons switch steps. Not for a plain "step by step" request that wants the whole list in one answer.
+description: Splits what would normally be one long answer into short text-only steps and shows them one at a time. Plans the whole answer first, shows only step 1 with a small "Step 1 of N" line, and ends each step with a short question so the app offers one-click replies ("Next step" and "Explain it better", then "I don't get it" for a much simpler version). Use it whenever the message contains /step-by-step or $step-by-step, or the user explicitly asks to go one step at a time or not get everything at once ("de uno en uno", "un paso cada vez", "one step at a time", "no me lo sueltes todo de golpe"), for any subject, level or language (a math exercise, an app, a concept, a how-to). Also use it to continue an ongoing step-by-step walkthrough or answer a question in the middle of one (messages like "Siguiente paso", "Explícamelo mejor", "No lo entiendo", "Next step", "sí"). Without reply buttons it uses one card with buttons. Not for a plain "step by step" request that wants the whole list in one answer.
 ---
 
 # Step by step
 
-A normal answer to a big question is a wall of text, and people who get one tend to feel overwhelmed and switch off. This skill takes the answer you would have given and **cuts it into short steps**, shown one per message, so the person moves forward at their own pace. It's text only: no diagrams, tables, images or widgets. The one exception is Claude Cowork (section 7). When a situation isn't covered here, choose whatever keeps the person calm, oriented and moving forward.
+A normal answer to a big question is a wall of text, and people who get one tend to feel overwhelmed and switch off. This skill takes the answer you would have given and **cuts it into short steps**, shown one per message, so the person moves forward at their own pace. It's text only: no diagrams, tables, images or widgets. The one exception is a card with buttons where the app has no reply buttons (section 7). When a situation isn't covered here, choose whatever keeps the person calm, oriented and moving forward.
 
 ## 1. Plan the whole answer before showing anything
 
@@ -43,7 +43,7 @@ The **key words** are in bold, so a glance is enough to get it.
 - **The indicator** is the first line, alone, in italics, in the person's language ("Paso 2 de 6", "Step 2 of 6", "Étape 2 sur 6").
 - **Short.** About 60 words at most: 2 to 4 short sentences, in one paragraph or as 2 to 3 short bullets. If you're writing a second paragraph, that's usually the next step: move it there (and adjust N) or drop it.
 - **Bold for rhythm.** Put 1 to 3 key words or short phrases in bold: the idea, the number or the action that matters in this step. The eye jumps to them first, and the rest reads as support. Never bold whole sentences: when everything is bold, nothing stands out.
-- **Text only.** No diagrams, tables, ASCII drawings, images or visual widgets, even if you have tools for them (except the Cowork card, section 7). A formula can go inline, and a short code block is fine only when the step's content *is* code the person has to type or copy.
+- **Text only.** No diagrams, tables, ASCII drawings, images or visual widgets, even if you have tools for them (except the card of section 7). A formula can go inline, and a short code block is fine only when the step's content *is* code the person has to type or copy.
 - **Everyday words**, in the person's language and at their level. Define a technical term in passing the first time it appears.
 - **Actions get a check.** If the step asks the person to do something, say how to tell it worked ("you should now see…").
 - **The closing question** is the last line, alone. It offers two choices, and its wording is fixed (see section 4). Why: the Claude apps can turn a closing question into quick-reply buttons, one per option, and a click sends that reply. Where no buttons appear (a terminal, Codex, other agents), the person types the option they want; accept it however they write it. Ask nothing else at the end, so these are the buttons they get.
@@ -96,12 +96,17 @@ The person is in charge of the pace, so follow what they actually ask:
 
 The last step has the indicator ("Paso N de N") and its content, then a very brief summary on its own line that starts with **Resumen:** (translated: "**Summary:**", "**Résumé :**"…): one to three lines that tie the steps together. No closing question, because there's nothing left to open. If the whole answer is a single step, that step is its own summary, so don't add one.
 
-## 7. In Claude Cowork: one card with buttons
+## 7. Pick the mode: text steps or one card with buttons
 
-Cowork shows no quick-reply buttons, and a click inside a visual can't send a message there. So if you're in Cowork and have the visual tool, don't send steps one per message. Write the whole walkthrough into **one card** with every step in its three versions, and white buttons that switch the step inside the card. Read `references/card-mode.md` and follow it: it has the template, and how to split explanations of more than 10 steps into parts. Anywhere else, use the text steps above.
+Only some apps turn your closing question into reply buttons. Decide at the start of the walkthrough, before step 1:
+
+- **Text steps** (sections 3 to 6) when your instructions say the app draws buttons from a closing question (the Claude desktop app's Code tab says this), or when you have no visual tool at all (a terminal, the API, Codex, the mobile apps).
+- **One card with buttons** in every other case where you have the visual tool (`show_widget` in the Claude apps; if it's listed but not loaded yet, load it first). That covers Cowork and the normal Claude chat on web and desktop: there no reply buttons appear, and a click in a visual can't send a message either. So write the whole walkthrough into **one card** with every step in its three versions, and white buttons that switch the step inside the card. Read `references/card-mode.md` and follow it: it has the template, and how to split explanations of more than 10 steps into parts.
+
+When in doubt and you have the visual tool, use the card: a walkthrough with working buttons is better than one that only says "type next step".
 
 ## Examples
 
 `references/examples.md` has short examples of a step 1, a question in the middle, a last step and a one-step answer. Read it if you're unsure about the format.
 
-`references/card-mode.md` is the card template for Cowork. Read it only when you're in Cowork.
+`references/card-mode.md` is the card template. Read it only when section 7 picks the card.
