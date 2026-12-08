@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: text-mode-seasons
+expected_outcome: |
+  No widget (no visual tool exists here). Only step 1 appears, in Spanish: the italic indicator '*Paso 1 de N*' on the first line, a text visual (a small table or a narrow code-block diagram, 32 characters per line or fewer), a few short sentences framing the puzzle (distance isn't the cause, and what we'll look at: the tilt of the axis), and a final line telling the user to type 'siguiente'. No LaTeX.

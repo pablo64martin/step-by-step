@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: cowork-no-click
+expected_outcome: |
+  English. Only step 1. Since clicks inside visuals don't send messages in Cowork, there is no clickable next-step button (a card with the indicator and a visual is fine). The step ends with a text line telling the user to type 'next'.

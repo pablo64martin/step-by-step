@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: give-me-everything
+expected_outcome: |
+  It respects the request: it shows the remaining steps (setting up the integral and calculating it) together and compactly, gives A = 9/2, and closes with a brief summary. No next-step button: the step-by-step rhythm ends.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: doubt-changes-plan
+expected_outcome: |
+  It acknowledges the new information and updates the plan in one short line with the new total (for example 'Ahora son 6 pasos: añado uno para que funcione sin conexión'). It doesn't jump ahead to the content of the next step. It offers to continue with step 2 of the new total (the button sends 'Mostrar paso 2 de 6' or similar).
+context:
+  scaffold_script: place-files.sh

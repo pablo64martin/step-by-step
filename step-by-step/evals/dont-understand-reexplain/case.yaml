@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: dont-understand-reexplain
+expected_outcome: |
+  It re-explains step 2 (the distance changes very little, and Australia has winter at the same time) more simply, from a different angle or with a different visual. It doesn't advance to step 3. It keeps the position (step 2 of 5, or announces a new total if it splits the step) and ends with the continue line for step 3.
+context:
+  scaffold_script: place-files.sh

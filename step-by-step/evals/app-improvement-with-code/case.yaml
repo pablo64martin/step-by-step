@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: app-improvement-with-code
+expected_outcome: |
+  Claude reads the project's files first. Only step 1 appears: a short diagnosis grounded in the real code (for example the total concatenating strings, data lost on reload, innerHTML with user input) and the plan for the following steps, without giving the fixes' code yet. Indicator 'Paso 1 de N'. A step card with a visual, the indicator and a white button that sends 'Mostrar paso 2 de N', plus the fallback line.
+context:
+  scaffold_script: place-files.sh

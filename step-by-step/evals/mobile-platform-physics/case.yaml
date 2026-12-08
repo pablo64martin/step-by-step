@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: mobile-platform-physics
+expected_outcome: |
+  Only step 1, in Spanish: what's asked (the braking distance), the data (v0 = 72 km/h = 20 m/s, v = 0, t = 4 s) and the method, without giving the result (40 m). A step card laid out for a phone (viewBox 380 wide) with the indicator, a compact visual and the white button that sends 'Mostrar paso 2 de N'. The fallback line after it.

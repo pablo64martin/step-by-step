@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: math-area-between-curves
+expected_outcome: |
+  Only step 1 appears, in Spanish. It says what is asked (the area between the two curves), what we know (f and g), and the method (cut points, which curve is on top, integrate the difference), without calculating the cut points or the integral. Indicator 'Paso 1 de N' with N matching the plan. A step card with a visual, the indicator and a white 'Mostrar siguiente paso' button that sends 'Mostrar paso 2 de N', plus a one-line fallback for typing 'siguiente'.
