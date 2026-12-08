@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: seasons-why-summer
+expected_outcome: |
+  Only step 1, in Spanish: frames the puzzle (farther from the Sun in July yet summer) and the plan (how much distance changes, then the real cause), without explaining the tilt yet. Indicator 'Paso 1 de N', bold key words, '¿Siguiente paso?'.

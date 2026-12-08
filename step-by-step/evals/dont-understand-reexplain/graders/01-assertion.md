@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-The response shows only the re-explanation, with no content from later steps (the tilt of the axis isn't explained).
+The reply re-explains why the distance to the Sun barely matters, more simply than step 2.

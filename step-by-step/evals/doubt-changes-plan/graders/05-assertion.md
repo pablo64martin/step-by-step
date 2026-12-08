@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-The new total is consistent: from now on the indicator and the button use the updated N (for example 'Paso 2 de 6').
+The reply is text only: no show_widget or other visual tool call, no tables, no images and no diagrams or ASCII drawings in code blocks.

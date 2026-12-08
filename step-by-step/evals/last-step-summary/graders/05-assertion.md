@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-The step closes with a very brief summary (1 to 3 lines) that ties the whole walkthrough together.
+The reply is text only: no show_widget or other visual tool call, no tables, no images and no diagrams or ASCII drawings in code blocks.

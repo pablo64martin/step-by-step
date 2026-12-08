@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-There's no next-step button or 'type next' line.
+The reply does not end with '¿Siguiente paso?'.

@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-The response doesn't show the content of the next step (step 4: setting up the integral) or of later steps.
+The reply answers why it matters which curve is on top (otherwise the integral comes out negative or the area is wrong).

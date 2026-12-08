@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-The response ends with the 'type siguiente' line.
+The reply does not show step 3 (the tilt of the Earth as the cause).

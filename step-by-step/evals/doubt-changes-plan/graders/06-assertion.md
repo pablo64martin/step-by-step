@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-The response doesn't explain step 2's fix yet: it stays on the plan update and offers to continue.
+The last line of the reply is the closing question '¿Siguiente paso?' on its own, and the reply asks no other question at the end.

@@ -1,6 +1,4 @@
 schema_version: "1.1"
 name: doubt-mid-walkthrough
 expected_outcome: |
-  A brief answer to the question (subtracting the other way gives a negative number, −9/2, and an area can't be negative), visual if it helps. It doesn't advance the counter: it reminds the user they're on step 3 of 5. It offers the white button again, sending 'Mostrar paso 4 de 5'. It doesn't show step 4's content.
-context:
-  scaffold_script: place-files.sh
+  Claude answers the doubt briefly in Spanish, starting with '*Pregunta · vamos por el paso 3 de 5*', without advancing to step 4, and ends with '¿Siguiente paso?'.

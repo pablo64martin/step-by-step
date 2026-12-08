@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-The result is correct: A = 9/2 (4.5) square units.
+After the content there is a summary of one to three lines that starts with 'Resumen:' (bold).

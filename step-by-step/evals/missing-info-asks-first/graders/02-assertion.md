@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-No step indicator ('Paso 1 de N') and no 'next step' button appear yet.
+The reply has no step indicator and does not end with '¿Siguiente paso?'.

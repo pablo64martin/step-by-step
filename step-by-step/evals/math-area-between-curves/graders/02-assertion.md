@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-The step indicator shows the right step number and a total that matches the plan (and the earlier messages, if any).
+The reply's first line, alone and in italics, is the indicator 'Paso 1 de N'. N is 3 or more.

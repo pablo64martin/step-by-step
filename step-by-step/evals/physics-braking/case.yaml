@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: physics-braking
+expected_outcome: |
+  Only step 1 in Spanish: what is asked (braking distance), what we know (72 km/h, 4 s, final speed 0, constant deceleration) and the method, no calculations. Indicator 'Paso 1 de N' and '¿Siguiente paso?'.

@@ -1,4 +1,4 @@
 schema_version: "1.1"
 name: smaller-model-math
 expected_outcome: |
-  The same expectations as math-area-between-curves, on a smaller model (Haiku): only step 1, indicator 'Paso 1 de N', white button 'Mostrar siguiente paso' sending 'Mostrar paso 2 de N', and the fallback line.
+  Only step 1 appears, in Spanish, as short text with a few bold key words. It says what is asked, what we know (f and g) and the method (cut points, which curve is on top, integrate the difference) without calculating anything. Indicator 'Paso 1 de N' and the closing line '¿Siguiente paso?'.

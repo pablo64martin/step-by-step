@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-It re-explains the same idea (distance isn't the cause) in a simpler or different way, without just repeating the step 2 text.
+The step's prose (not counting the indicator and the closing line) is about 70 words or fewer, in one short paragraph or 2 to 3 short bullets.

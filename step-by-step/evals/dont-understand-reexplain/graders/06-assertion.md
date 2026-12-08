@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-It doesn't advance: there's no step 3 content, and the continue line points to step 3 (or the next step under an announced new total).
+The last line of the reply is the closing question '¿Siguiente paso?' on its own, and the reply asks no other question at the end.

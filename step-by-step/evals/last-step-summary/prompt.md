@@ -7,6 +7,6 @@ allowed_tools: [Read, Glob, Grep, Skill, Write, Edit, Bash]
 
 (Continuing the conversation in files/math-to-step4.md)
 
-Mostrar paso 5 de 5
+Siguiente paso
 
 Input files: math-to-step4.md

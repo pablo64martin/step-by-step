@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-The walkthrough is not padded: the planned total N is 1 or 2.
+The answer is not padded: the whole reply is about 40 words or fewer.

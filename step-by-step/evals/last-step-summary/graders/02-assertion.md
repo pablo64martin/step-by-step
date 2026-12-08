@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-The response shows only the final step (it doesn't repeat earlier steps in full).
+The area given is 9/2 (4.5) square units.

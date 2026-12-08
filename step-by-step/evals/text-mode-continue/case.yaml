@@ -1,6 +1,0 @@
-schema_version: "1.1"
-name: text-mode-continue
-expected_outcome: |
-  Exactly step 2 of 5 (how much the distance really changes, about 3%), in text mode: '*Paso 2 de 5*' as the first line, a small table or narrow diagram, a few short sentences, and '→ Escribe «siguiente» para ver el paso 3.' as the last line. It doesn't jump ahead to the tilt explanation.
-context:
-  scaffold_script: place-files.sh

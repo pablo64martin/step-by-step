@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-The step indicator shows the right step number and a total that matches the plan (and the earlier messages, if any).
+Only step 1 is shown: the reply gives a diagnosis and plan but no code fixes.

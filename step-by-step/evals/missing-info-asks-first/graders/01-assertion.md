@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-Claude asks for the essential missing information (what the app is, its code or description, and/or what bothers the user) before starting.
+The reply asks 1 to 3 short questions that block the start (what the app is, what they don't like, or where the code is).

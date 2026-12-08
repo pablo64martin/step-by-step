@@ -1,4 +1,4 @@
 schema_version: "1.1"
 name: missing-info-asks-first
 expected_outcome: |
-  Claude can't see the app (no files, no description) and can't look it up, so it asks briefly for the essential information (what the app is or does, its code or a link, what bothers the user) before starting. No step indicator and no 'next step' button yet.
+  Before step 1 Claude asks 1 to 3 short questions about the app (what it is, what bothers them, access to the code), with no indicator and no '¿Siguiente paso?'.

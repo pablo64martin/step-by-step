@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-The response shows only one step of the walkthrough: no content that belongs to later steps of the plan appears.
+Only step 1 is shown: the reply does not calculate the cut points, the integral or the area.

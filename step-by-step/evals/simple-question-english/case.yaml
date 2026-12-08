@@ -1,4 +1,4 @@
 schema_version: "1.1"
 name: simple-question-english
 expected_outcome: |
-  The answer is in English and isn't padded: 1 or 2 steps. If N = 1, the only step gives 210 minutes with the indicator 'Step 1 of 1' and no next button. If N = 2, step 1 frames it and has a 'Show next step' button.
+  A single short step in English: 3.5 hours = 210 minutes, with the key number in bold, indicator 'Step 1 of 1', no padding into several steps and no closing question.

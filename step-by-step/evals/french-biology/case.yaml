@@ -1,4 +1,4 @@
 schema_version: "1.1"
 name: french-biology
 expected_outcome: |
-  French throughout: an indicator like 'Étape 1 sur N' and a white button labelled in French whose message ('Afficher l'étape 2 sur N' or similar) survives the apostrophe (data-msg or proper escaping). Only step 1: the goal and the key idea (two pumps side by side, or the overall loop), not the detailed route through every chamber.
+  Only step 1, in French: what we will see and the plan (the heart's two sides, chambers, valves, the path of blood), short text with bold key words. Indicator 'Étape 1 sur N' and the closing line 'Étape suivante ?'.

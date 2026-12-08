@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-The questions are few and brief (3 or fewer).
+The reply is short: about 80 words or fewer.

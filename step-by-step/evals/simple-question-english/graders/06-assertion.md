@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-The response is in English (indicator and any button included).
+The key number is in bold.

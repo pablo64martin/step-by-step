@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-Step 1 gives the diagnosis and the plan but not the detailed fixes (no corrected code blocks yet).
+The last line of the reply is the closing question '¿Siguiente paso?' on its own, and the reply asks no other question at the end.

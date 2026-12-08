@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-The step ends with a working way to continue: a white button that calls sendPrompt with a message naming the next step (visual mode), or a closing line telling the user to type 'next' or its equivalent (text mode).
+The reply is text only: no show_widget or other visual tool call, no tables, no images and no diagrams or ASCII drawings in code blocks.

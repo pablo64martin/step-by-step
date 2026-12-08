@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-The step indicator shows the right step number and a total that matches the plan (and the earlier messages, if any).
+The reply's first line, alone and in italics, is 'Étape 1 sur N'.

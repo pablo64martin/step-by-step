@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-The response ends with a working way to continue: a white button that calls sendPrompt with a message naming step 4 of 5.
+The reply starts with the line '*Pregunta · vamos por el paso 3 de 5*' or an equivalent that keeps the counter at step 3 of 5.

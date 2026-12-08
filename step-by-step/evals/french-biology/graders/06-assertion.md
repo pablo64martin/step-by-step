@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-The button's message contains no unescaped character that would break the JavaScript (it uses data-msg, or the apostrophe is escaped), and clicking it sends the right message.
+The step puts 1 to 3 key words or short phrases in bold, and no whole sentence is bold.

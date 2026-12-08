@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-The response doesn't show the content of later steps (no code fixes).
+The reply says the plan changes, with a new total above 5 (for example 'Ahora son 6 pasos').
