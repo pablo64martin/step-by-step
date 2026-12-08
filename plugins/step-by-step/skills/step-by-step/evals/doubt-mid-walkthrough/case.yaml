@@ -1,4 +1,4 @@
 schema_version: "1.1"
 name: doubt-mid-walkthrough
 expected_outcome: |
-  Claude answers the doubt briefly in Spanish, starting with '*Pregunta · vamos por el paso 3 de 5*', without advancing to step 4. No closing question.
+  Claude answers the doubt briefly in Spanish, starting with '*Pregunta · vamos por el paso 3 de 5*', without advancing to step 4. It ends with the line '¿Siguiente paso?' alone.

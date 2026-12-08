@@ -21,6 +21,8 @@ El camino será:
 - Pasar los gramos de hidrógeno a **moles**
 - Ver en la **reacción ajustada** cuántos moles de agua salen
 - Volver a **gramos** al final
+
+¿Siguiente paso?
 ```
 
 Note what step 1 *doesn't* do: it doesn't balance the reaction or calculate anything. It only frames the problem.
@@ -43,6 +45,8 @@ The plan:
 - Add a **written agenda** with an owner for each item
 - Give each topic a **timebox**, with someone keeping time
 - **Try it for three weeks** and check that it ends on time
+
+Next step?
 ```
 
 ## 3. A question in the middle (Spanish)
@@ -57,6 +61,8 @@ Porque **los átomos no aparecen ni desaparecen**: solo se recolocan.
 A la derecha hay 2 H₂O, y cada una lleva 2 átomos de H: en total, **4 H**.
 
 Una molécula de H₂ solo aporta 2, así que hacen falta **dos**: 2 H₂.
+
+¿Siguiente paso?
 ```
 
 The counter doesn't move: a question isn't a step.
@@ -81,6 +87,8 @@ Resultado:
 2 H₂ + O₂ → 2 H₂O   (4 H y 2 O a cada lado)
 
 Esta reacción nos dirá cuántos moles de agua salen de cada mol de hidrógeno.
+
+¿Siguiente paso?
 ```
 
 They reply **No lo entiendo**: the same step again, much simpler and calmer, from something they already know.
@@ -94,6 +102,8 @@ Vamos con calma, con piezas de LEGO:
 - Con lo que tienes salen **2 aguas**, y no sobra ninguna pieza.
 - No has perdido ni ganado piezas: solo las has **recolocado**.
 - Eso es lo que dice 2 H₂ + O₂ → 2 H₂O: **las piezas de un lado son las mismas que las del otro**.
+
+¿Siguiente paso?
 ```
 
 If they now reply **Siguiente paso**, step 3 comes at normal size.
@@ -122,7 +132,7 @@ Tiene sentido: el agua pesa más que el hidrógeno del que salió, porque se le 
 **Resumen:** 4 g de H₂ → 2 mol → 2 mol de H₂O → 36 g. La clave fue pasar a moles para usar la reacción.
 ```
 
-The summary closes the walkthrough.
+The summary closes the walkthrough, with no closing line.
 
 ## 7. A step that uses a few extra formats (Spanish)
 
@@ -155,6 +165,8 @@ Arráncalo con `node index.js` y abre `http://localhost:3000` en el navegador.
 > Deberías ver la palabra **Hola**.
 
 ⚠️ Si sale «address already in use», otro programa usa ese puerto: cambia el 3000 por 3001.
+
+¿Siguiente paso?
 ````
 
 ## 8. A trivial question (N = 1)
@@ -169,4 +181,4 @@ Arráncalo con `node index.js` y abre `http://localhost:3000` en el navegador.
 So 15% of 80 is **12**.
 ```
 
-One short step is the honest size here: the length guide is for real steps, not for padding. With a single step there's no separate summary: the step is the summary.
+One short step is the honest size here: the length guide is for real steps, not for padding. With a single step there's no separate summary and no closing line: the step is the summary.
