@@ -4,7 +4,7 @@ A skill for Claude and OpenAI Codex that walks the user through any explanation,
 
 - Plans the whole answer first, then shows only step 1 with a small *Step 1 of N* line.
 - Airy written steps: short blocks, lists and **bold**, plus quotes, small titles, code blocks, emoji or a small table only when they help. No diagrams or widgets.
-- Each step ends with a short **Next step?** line (**Last step?** just before the end, always in the language of the request), which the Claude desktop app turns into a reply button. The person replies **Next step**, **Explain it better** (the same step, a bit longer) or **I don't get it** (a much simpler, calmer version). After a question in the middle, the line adds a second option adapted to the question, such as **Next step, or still don't get it?** or **Next step, or still not working?**. Where the app can show visuals (Cowork, Claude chat), one card holds every step with white buttons.
+- Each step ends with a short **Next step?** line (**Last step?** just before the end, always in the language of the request), which the Claude desktop app turns into a reply button. The person replies **Next step**, **Explain it better** (the same step, a bit longer) or **I don't get it** (a much simpler, calmer version, as many times as needed, each time from a new angle). After a question in the middle, the line adds a second option adapted to the question, such as **Next step, or still don't get it?** or **Next step, or still not working?**. Where the app can show visuals (Cowork, Claude chat), one card holds every step with white buttons.
 - Questions in the middle get a short answer without advancing; the last step ends with a brief summary.
 - Works for any subject, level and language. Instructions are in English; Claude answers in the user's language.
 
@@ -44,5 +44,5 @@ This repository is a plugin marketplace with one plugin, `step-by-step`, that bu
 - `plugins/step-by-step/skills/step-by-step/references/examples.md` – short examples of the format
 - `plugins/step-by-step/skills/step-by-step/agents/openai.yaml` – display name for Codex
 - `plugins/step-by-step/skills/step-by-step/references/card-mode.md` – the one-card mode with buttons, used where the app shows no reply buttons (Cowork, Claude chat)
-- `plugins/step-by-step/skills/step-by-step/evals/` – 22 test cases (runnable with `claude plugin eval`)
+- `plugins/step-by-step/skills/step-by-step/evals/` – 23 test cases (runnable with `claude plugin eval`)
 - `step-by-step.skill` – packaged skill for manual upload

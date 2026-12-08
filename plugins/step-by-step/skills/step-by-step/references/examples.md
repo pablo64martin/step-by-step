@@ -88,7 +88,7 @@ Resultado:
 
 Esta reacción nos dirá cuántos moles de agua salen de cada mol de hidrógeno.
 
-¿Siguiente paso?
+¿Siguiente paso o sigues sin entenderlo?
 ```
 
 They reply **No lo entiendo**: the same step again, much simpler and calmer, from something they already know.
@@ -103,7 +103,7 @@ Vamos con calma, con piezas de LEGO:
 - No has perdido ni ganado piezas: solo las has **recolocado**.
 - Eso es lo que dice 2 H₂ + O₂ → 2 H₂O: **las piezas de un lado son las mismas que las del otro**.
 
-¿Siguiente paso?
+¿Siguiente paso o sigues sin entenderlo?
 ```
 
 If they now reply **Siguiente paso**, step 3 comes at normal size.
