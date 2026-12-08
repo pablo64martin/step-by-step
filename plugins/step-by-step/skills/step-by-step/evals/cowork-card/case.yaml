@@ -1,4 +1,4 @@
 schema_version: "1.1"
 name: cowork-card
 expected_outcome: |
-  In Cowork, Claude writes one show_widget card that holds every step of the photosynthesis walkthrough in five versions (normal, more detailed and three calm ones from different angles), with white buttons that switch steps inside the card without sendPrompt, preceded by one short line in the chat.
+  In Cowork, Claude writes one show_widget card that holds every step of the photosynthesis walkthrough in four versions (normal, more detailed and two simplified ones from different angles), with white buttons that switch steps inside the card without sendPrompt, preceded by one short line in the chat.

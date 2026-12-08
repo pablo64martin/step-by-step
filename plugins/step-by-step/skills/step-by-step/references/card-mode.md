@@ -1,38 +1,28 @@
 # Card mode (apps without reply buttons)
 
-In Cowork and the normal Claude chat, quick-reply buttons don't appear and a click inside a visual can't send a message. So there the walkthrough lives inside **one card** that already holds every step in several versions, and the buttons just switch what the card shows. Nothing is sent to the chat, so it works there.
+In Cowork and the Claude chat no reply buttons appear and a click in a visual can't send a message, so the walkthrough lives in **one card** that already holds every step, and its buttons switch what it shows.
 
-Use this mode when SKILL.md section 7 picks it: you have the visual tool (`show_widget`) and you're not in the Claude desktop app's Code tab.
+## Writing it
 
-## Before writing the card
-
-1. Plan the whole answer and fix N, as in SKILL.md section 1. Ask for missing information first, in plain chat text.
-2. Call the visual tool's `read_me` once in the conversation if you haven't yet.
-3. Write, for **every** step, the versions from SKILL.md section 4:
-   - **normal**: the idea, the why and an example, usually 100 to 180 words, 2 to 5 bold key phrases;
-   - **más detallado**: usually 180 to 250 words, adding more reasoning, the skipped move or another example;
-   - **simplificado**: **three** of them, each from a **different angle** (an everyday comparison, a tiny example with real numbers, one step further back to the idea it leans on), each 4 to 6 very short bullets, one small move each, no jargon.
-   The last step's versions each end with the **Resumen:** line.
-4. Keep every version **airy**, as in SKILL.md section 3: short `<p>` blocks of at most two short sentences, a `<ul>` list for three or more things, and the example in its own `<p>`. Never one long paragraph.
-5. Inside the card use HTML for the same formats: `<p>`, `<ul>`/`<ol>` with `<li>` (no trailing commas), `<b>`, `<i>`, `<code>`, `<blockquote>` for the example or result, `<h4>` for a small title, `<s>` for a mistake, meaningful emoji. Use them only when they help, as in SKILL.md section 3. No drawings or images. Write math with Unicode (x², √, ∫, →), because LaTeX doesn't render inside the card.
-
-## Bigger explanations
-
-One card holds **up to 8 steps**. That's already 40 texts, and more makes the first answer slow and the card heavy.
-
-If the plan has more than 8 steps, split it into **parts** of at most 8 steps, each part with its own idea ("Parte 1 de 2: preparar el terreno"). The indicator counts within the whole plan ("Paso 12 de 18"), so the person always knows where they are. On the last step of a part, instead of "Siguiente paso", the card shows a line in the person's language: «Escribe *siguiente parte* en el chat para continuar.» or "Type *next part* in the chat to continue." When they do, write the next part's card the same way.
+1. Plan the answer and fix N (SKILL.md section 1). Ask for missing information first, in chat text. Call the visual tool's `read_me` once if you haven't yet.
+2. For **every** step write four versions, each airy (short `<p>`, `<ul>` for three or more things, the example in its own `<p>`):
+   - **normal**: 100 to 180 words, 2 to 5 bold phrases
+   - **más detallado**: 180 to 250 words, more reasoning or another example
+   - **simplificado 1** and **simplificado 2**: 4 to 6 tiny bullets each, no jargon, from **two different angles** (an everyday comparison, a tiny example with real numbers)
+   The last step's versions end with the **Resumen:** line.
+3. HTML only: `<p>`, `<ul>`/`<ol>`/`<li>` (no trailing commas), `<b>`, `<i>`, `<code>`, `<blockquote>`, `<h4>`, `<s>`, meaningful emoji. Math in Unicode (x², √, ∫), since LaTeX doesn't render there.
+4. **Up to 6 steps per card.** With more, split the plan into parts of up to 6 ("Parte 1 de 2: …"); the indicator still counts over the whole plan ("Paso 9 de 12"). Set `L.partEnd` on a part that isn't the last; when they type *siguiente parte*, write the next card.
 
 ## Around the card
 
-- **Before the card**, one short line in the chat, in the person's language, such as «Usa los botones de la tarjeta para avanzar a tu ritmo.» or "Use the card's buttons to go at your own pace." Nothing else: the content is in the card.
-- **"No lo entiendo" typed in the chat** (or "sigo sin entenderlo el paso 3"): the card's versions ran out for that step. Answer in chat text with a **new** explanation of that step, clearer than all the card's versions, from an angle the card didn't use (SKILL.md section 4, "There's no limit"). Start with `*Paso 3 de 5 · simplificado*` and end with «¿Lo ves ahora? Si no, escribe *sigo sin entenderlo* y lo intento de otra forma.» Each time they write it again, another new angle. There's no limit. When they get it, they go back to the card.
-- **A question typed in the chat** while they use the card: answer it in chat text, short, with the same bold rhythm, starting with `*Pregunta*`. Don't write a new card for a question. End with «Sigue con la tarjeta cuando quieras.»
-- **"Dámelo todo"**: answer in plain chat text with every step, compact, and no card.
-- **A plan change** that adds steps: say so in one line and write a new card with the updated plan, starting at the step they were on.
+- **Before it**, one short line in chat: «Usa los botones de la tarjeta para avanzar a tu ritmo.» Nothing else.
+- **"No lo entiendo" typed in chat** (the card's versions ran out): explain that step again in chat text, clearer and from an angle the card didn't use. Start with `*Paso 3 de 5 · simplificado*` and end with «¿Lo ves ahora? Si no, escribe *sigo sin entenderlo* y lo intento de otra forma.» No limit, a new angle each time.
+- **A question typed in chat**: answer it short in chat text, starting with `*Pregunta*` and ending with «Sigue con la tarjeta cuando quieras.» No new card.
+- **"Dámelo todo"**: every step in chat text, compact, no card. **A plan change**: say it in one line and write a new card from the step they were on.
 
 ## The card
 
-Fill in the `steps` array, and translate **every label in `L`** into the language of the request (the table in SKILL.md section 4 has the usual wording). The Spanish labels in the template are only an example: for a request in English, the buttons must read "Next step", "Last step" (on the step before the last), "Explain it better" and "I don't get it", and the indicator "Step 3 of 5". Keep everything else as it is. Each step is `[normal, más detallado, simplificado 1, simplificado 2, simplificado 3]`, each an HTML string using the tags listed above. Use the template's ids and class names as given.
+Fill in `steps` (`[normal, más detallado, simplificado 1, simplificado 2]` per step, HTML strings) and translate **every label in `L`** into the request's language (`references/languages.md`); in English the buttons read "Next step", "Last step", "Explain it better", "I don't get it". Keep the rest of the template as it is.
 
 ```html
 <h2 class="sr-only">Explicación paso a paso: TEMA</h2>
@@ -55,7 +45,7 @@ Fill in the `steps` array, and translate **every label in `L`** into the languag
 const L={step:"Paso",of:"de",more:" · más detallado",calm:" · simplificado",next:"Siguiente paso",final:"Último paso",better:"Explícamelo mejor",lost:"No lo entiendo",chat:"Escribe <b>no lo entiendo</b> en el chat y te lo explico de otra forma.",partEnd:""};
 const FIRST=1, TOTAL=5;
 const steps=[
- ["<p>normal</p>","<p>más detallado</p>","<ul><li>simplificado 1</li></ul>","<ul><li>simplificado 2</li></ul>","<ul><li>simplificado 3</li></ul>"]
+ ["<p>normal</p>","<p>más detallado</p>","<ul><li>simplificado 1</li></ul>","<ul><li>simplificado 2</li></ul>"]
 ];
 let i=0,lv=0,loops=0;
 function mk(t,f){const b=document.createElement('button');b.className='sbsbtn';b.textContent=t;b.onclick=f;return b}
@@ -73,9 +63,7 @@ render();
 </script>
 ```
 
-- **"No lo entiendo" never stops working.** Each press shows the next *simplificado* version; after the last one it starts again from the first and adds, under it, the line in `L.chat`, so the person always sees something change and knows they can ask in the chat for yet another explanation. Translate `L.chat` too ("Type <b>I don't get it</b> in the chat and I'll explain it another way.").
-- `FIRST` is the number of the card's first step (1, or 9 for a second part) and `TOTAL` is N for the whole plan.
-- `L.partEnd` stays empty on the last card. On a part that isn't the last, set it to the «Escribe *siguiente parte*…» line, wrapped in `<p>`.
-- Keep the buttons white with dark text in light and dark mode, at least 44 px tall: they are the only actions in the card.
-- The buttons never call `sendPrompt`: in these apps that wouldn't send anything, and the card doesn't need it.
-- Escape any `"` inside a step's text as `\"`, and don't use a backslash anywhere else in the strings.
+- `FIRST` is the card's first step number and `TOTAL` is N for the whole plan. `L.partEnd` stays empty on the last card; otherwise it's the «Escribe *siguiente parte* en el chat para continuar.» line in `<p>`.
+- **"No lo entiendo" never stops working**: it cycles through the simplified versions and, from the second round on, adds the `L.chat` line, which points to the chat for yet another explanation.
+- Buttons stay white with dark text, at least 44 px tall, and never call `sendPrompt`.
+- Escape `"` inside a step's text as `\"`; no other backslashes in the strings.

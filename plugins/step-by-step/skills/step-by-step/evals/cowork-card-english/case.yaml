@@ -1,4 +1,4 @@
 schema_version: "1.1"
 name: cowork-card-english
 expected_outcome: |
-  In Cowork, one card with every step in five versions (normal, more detailed, three calm ones), and every label in English: 'Step 1 of N', 'Next step', 'Explain it better', 'I don't get it', 'Summary:'.
+  In Cowork, one card with every step in four versions (normal, more detailed, two simplified ones), and every label in English: 'Step 1 of N', 'Next step', 'Explain it better', 'I don't get it', 'Summary:'.
