@@ -62,10 +62,10 @@ A la derecha hay 2 H₂O, y cada una lleva 2 átomos de H: en total, **4 H**.
 
 Una molécula de H₂ solo aporta 2, así que hacen falta **dos**: 2 H₂.
 
-¿Siguiente paso?
+¿Siguiente paso o sigue sin funcionar?
 ```
 
-The counter doesn't move: a question isn't a step.
+The counter doesn't move: a question isn't a step. The closing line after a question offers two buttons, **Siguiente paso** and **Sigue sin funcionar**.
 
 ## 4. "Explícamelo mejor", then "No lo entiendo"
 

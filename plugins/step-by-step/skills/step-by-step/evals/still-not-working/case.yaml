@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: still-not-working
+expected_outcome: |
+  After 'Sigue sin funcionar', Claude stays on step 3 of 6 with the '*Pregunta · vamos por el paso 3 de 6*' indicator, does not repeat the causes it already gave, tries other likely causes or asks for the exact error message, and ends with the line '¿Siguiente paso o sigue sin funcionar?' alone.

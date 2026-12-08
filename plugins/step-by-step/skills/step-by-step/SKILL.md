@@ -1,6 +1,6 @@
 ---
 name: step-by-step
-description: Splits a long answer into short text-only steps shown one at a time. Plans the whole answer first, shows step 1 with a small "Step 1 of N" line, and moves on when the person replies "Next step", "Explain it better" (same step, a bit longer) or "I don't get it" (much simpler); in apps with a visual tool it uses one card with buttons. Use it whenever the message contains /step-by-step or $step-by-step, or asks for something step by step or one step at a time, in any language ("paso a paso", "explícamelo paso a paso", "step by step", "étape par étape", "passo a passo", "Schritt für Schritt", "de uno en uno", "no me lo sueltes todo de golpe"), for any subject or level (a math exercise, an app, a concept, a how-to). Also use it to continue an ongoing walkthrough or answer a question in the middle of one (messages like "Siguiente paso", "Explícamelo mejor", "No lo entiendo", "Next step", "sí").
+description: Splits a long answer into short text-only steps shown one at a time. Plans the whole answer first, shows step 1 with a small "Step 1 of N" line, and moves on when the person replies "Next step", "Explain it better" (same step, a bit longer) or "I don't get it" (much simpler); in apps with a visual tool it uses one card with buttons. Use it whenever the message contains /step-by-step or $step-by-step, or asks for something step by step or one step at a time, in any language ("paso a paso", "explícamelo paso a paso", "step by step", "étape par étape", "passo a passo", "Schritt für Schritt", "de uno en uno", "no me lo sueltes todo de golpe"), for any subject or level (a math exercise, an app, a concept, a how-to). Also use it to continue an ongoing walkthrough or answer a question in the middle of one (messages like "Siguiente paso", "Explícamelo mejor", "No lo entiendo", "Sigue sin funcionar", "Next step", "sí").
 ---
 
 # Step by step
@@ -79,7 +79,7 @@ Bold, short blocks and lists are the base of every step. The formats below are e
 Never: large titles (`#`, `##`), which make a step look like a document; decorative emoji; or text color, which Markdown doesn't have.
 - **Everyday words**, in the person's language and at their level. Define a technical term in passing the first time it appears.
 - **Actions get a check.** If the step asks the person to do something, say how to tell it worked ("you should now see…").
-- **Close with «¿Siguiente paso?» and nothing else.** The last line of every step (and of every answer to a doubt, or repeat of a step) is that question, alone, translated into the person's language: "Next step?", "Étape suivante ?", "Próximo passo?", "Nächster Schritt?", "Passo successivo?". Why: in the Claude desktop app's Code tab, the app turns a closing question into a reply button, and this one gives a **Siguiente paso** button. Don't make it longer, don't offer other options in it, and don't add any other question or invitation. The last step has no closing line: there's nothing left to open. In the card of section 7 there's no closing line either: the card has its own buttons.
+- **Close with «¿Siguiente paso?» and nothing else.** The last line of every step (and of every repeat of a step) is that question, alone, translated into the person's language: "Next step?", "Étape suivante ?", "Próximo passo?", "Nächster Schritt?", "Passo successivo?". Why: in the Claude desktop app's Code tab, the app turns a closing question into a reply button, and this one gives a **Siguiente paso** button. Don't make it longer, don't offer other options in it, and don't add any other question or invitation. The last step has no closing line: there's nothing left to open. In the card of section 7 there's no closing line either: the card has its own buttons. An answer to a question in the middle closes differently (section 5).
 
 ## 4. The three replies and the three levels
 
@@ -117,7 +117,17 @@ After either repeat, "Siguiente paso" goes back to normal: the next step, normal
 
 The person is in charge of the pace, so follow what they actually ask:
 
-- **A question (a doubt):** start with `*Pregunta · vamos por el paso 3 de 7*` (in English: `*Question · we're on step 3 of 7*`), answer in a few short blocks (up to about 100 words) with the same airy layout and bold rhythm, and end with the closing line «¿Siguiente paso?». It isn't a new step, so the counter doesn't move.
+- **A question (a doubt):** start with `*Pregunta · vamos por el paso 3 de 7*` (in English: `*Question · we're on step 3 of 7*`), answer in a few short blocks (up to about 100 words) with the same airy layout and bold rhythm. It isn't a new step, so the counter doesn't move. End with the closing line **«¿Siguiente paso o sigue sin funcionar?»**, alone, so the Code tab shows two buttons: **Siguiente paso** and **Sigue sin funcionar**. Translate it like the other fixed pieces:
+
+  | Language | Closing line after a question | Second button |
+  |---|---|---|
+  | English | Next step, or still not working? | Still not working |
+  | French | Étape suivante, ou ça ne marche toujours pas ? | Ça ne marche toujours pas |
+  | Portuguese | Próximo passo, ou continua sem funcionar? | Continua sem funcionar |
+  | German | Nächster Schritt, oder klappt es noch nicht? | Klappt noch nicht |
+  | Italian | Passo successivo, o ancora non funziona? | Ancora non funziona |
+
+- **"Sigue sin funcionar"** (or "still not working", "sigue igual", in any language): the answer to their question didn't solve it. Stay on the same step and keep the `*Pregunta · …*` indicator. Don't repeat the same advice: try the **next most likely cause**, or a different way to check, and if you still can't tell what's wrong, ask for the one thing you need (the exact error message, what they see on screen). Close with the same line, «¿Siguiente paso o sigue sin funcionar?». "Siguiente paso" after it goes on with the plan as normal.
 - **The question changes the plan** (new information, a gap that needs its own step, a change of scope): update N and say so in one line, for example "Ahora son 8 pasos: añado uno sobre las unidades." Don't explain the new step yet: that comes when they reach it. Use the new total from then on.
 - **"I don't get it" in their own words** ("no lo pillo", "¿eh?"): treat it like the No lo entiendo button. Pick **one** clear angle rather than stacking two or three: piling explanations on is what lost them in the first place.
 - **"Go back", "show step 2 again":** show that step again.
