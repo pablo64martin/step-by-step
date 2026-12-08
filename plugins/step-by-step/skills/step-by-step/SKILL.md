@@ -96,11 +96,11 @@ Every step can be read at three levels, and the person moves between them with t
 
 | Language | Indicator · notes | Closing line (· before the last step) | Replies / buttons | Summary |
 |---|---|---|---|---|
-| English | Step 2 of 5 · more detailed · taking it slowly | Next step? · Last step? | Next step · Explain it better · I don't get it | Summary: |
-| French | Étape 2 sur 5 · plus détaillé · tranquillement | Étape suivante ? · Dernière étape ? | Étape suivante · Explique-moi mieux · Je ne comprends pas | Résumé : |
-| Portuguese | Passo 2 de 5 · mais detalhado · com calma | Próximo passo? · Último passo? | Próximo passo · Explica-me melhor · Não entendo | Resumo: |
-| German | Schritt 2 von 5 · ausführlicher · ganz in Ruhe | Nächster Schritt? · Letzter Schritt? | Nächster Schritt · Erklär es besser · Ich verstehe es nicht | Zusammenfassung: |
-| Italian | Passo 2 di 5 · più dettagliato · con calma | Passo successivo? · Ultimo passo? | Passo successivo · Spiegamelo meglio · Non capisco | Riepilogo: |
+| English | Step 2 of 5 · more detailed · simplified | Next step? · Last step? | Next step · Explain it better · I don't get it | Summary: |
+| French | Étape 2 sur 5 · plus détaillé · simplifié | Étape suivante ? · Dernière étape ? | Étape suivante · Explique-moi mieux · Je ne comprends pas | Résumé : |
+| Portuguese | Passo 2 de 5 · mais detalhado · simplificado | Próximo passo? · Último passo? | Próximo passo · Explica-me melhor · Não entendo | Resumo: |
+| German | Schritt 2 von 5 · ausführlicher · vereinfacht | Nächster Schritt? · Letzter Schritt? | Nächster Schritt · Erklär es besser · Ich verstehe es nicht | Zusammenfassung: |
+| Italian | Passo 2 di 5 · più dettagliato · simplificado | Passo successivo? · Ultimo passo? | Passo successivo · Spiegamelo meglio · Non capisco | Riepilogo: |
 
 For any other language, translate the same pieces naturally, keeping them just as short. Accept the person's replies in their language too ("Next step", "Explain it better", "I don't get it", "Weiter", "Suivant"…), whatever their capitalization.
 
@@ -110,11 +110,11 @@ For any other language, translate the same pieces naturally, keeping them just a
 
 **Explícamelo mejor** repeats the **same step**, a little more developed: more reasoning, the skipped move or an extra example, with the same airy layout (short blocks, lists, the example on its own line). Usually 180 to 250 words. Add the *why* behind it, the intermediate move that was skipped, or one concrete example. The indicator stays on the same step with a note: `*Paso 2 de 5 · más detallado*`. Don't move on to the next idea.
 
-**No lo entiendo** repeats the **same step again, much clearer and calmer**, because both earlier versions failed. Start from what they surely know, go in very small moves (4 to 6 short bullets or lines, one move each), use an everyday comparison or a tiny worked example, and no new jargon. A reassuring half-sentence at the start is fine ("Vamos con calma."), but no long apology. Indicator: `*Paso 2 de 5 · con calma*`. If they press it again, try a **different** angle each time; don't repeat the same explanation slower.
+**No lo entiendo** repeats the **same step again, much clearer and calmer**, because both earlier versions failed. Start from what they surely know, go in very small moves (4 to 6 short bullets or lines, one move each), use an everyday comparison or a tiny worked example, and no new jargon. A reassuring half-sentence at the start is fine ("Vamos con calma."), but no long apology. Indicator: `*Paso 2 de 5 · simplificado*`. If they press it again, try a **different** angle each time; don't repeat the same explanation slower.
 
 **Close every repeat with «¿Siguiente paso o sigues sin entenderlo?»**, alone (before the last step, «¿Último paso o sigues sin entenderlo?»; translated: "Next step, or still don't get it?", "Étape suivante, ou tu ne comprends toujours pas ?", "Próximo passo, ou continuas sem entender?", "Nächster Schritt, oder immer noch unklar?", "Passo successivo, o ancora non ti è chiaro?"). Why: after a repeat, the person must always keep the way to ask for an even clearer version. In the Code tab this gives two buttons, **Siguiente paso** and **Sigo sin entenderlo**; with a closing of «¿Siguiente paso?» alone, that second button would disappear.
 
-**There's no limit.** "Sigo sin entenderlo", "No lo entiendo" or "Explícamelo mejor" can come 5, 10 or 20 times on the same step: someone really may not get it, and that's fine. Every time, write a new explanation that is **clearer than the last**, never the same one again, and never say that it can't be explained more simply, suggest they look elsewhere or drop the option from the closing line. Keep the indicator `*Paso 2 de 5 · con calma*`. Go through different angles, one per try:
+**There's no limit.** "Sigo sin entenderlo", "No lo entiendo" or "Explícamelo mejor" can come 5, 10 or 20 times on the same step: someone really may not get it, and that's fine. Every time, write a new explanation that is **clearer than the last**, never the same one again, and never say that it can't be explained more simply, suggest they look elsewhere or drop the option from the closing line. Keep the indicator `*Paso 2 de 5 · simplificado*`. Go through different angles, one per try:
 
 - An **everyday comparison** from another area (cooking, a shop, a game)
 - A **tiny example** with real, small numbers or a concrete case

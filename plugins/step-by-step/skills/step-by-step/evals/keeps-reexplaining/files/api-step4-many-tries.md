@@ -12,12 +12,12 @@
 
 **User:** Sigo sin entenderlo
 
-**Assistant:** *Paso 4 de 6 · con calma* — compares the API to a shop counter: `/` is saying hello, `/tareas` is asking for the shopping list, and `res.json` hands the list over written neatly. Ends with «¿Siguiente paso o sigues sin entenderlo?».
+**Assistant:** *Paso 4 de 6 · simplificado* — compares the API to a shop counter: `/` is saying hello, `/tareas` is asking for the shopping list, and `res.json` hands the list over written neatly. Ends with «¿Siguiente paso o sigues sin entenderlo?».
 
 **User:** Sigo sin entenderlo
 
-**Assistant:** *Paso 4 de 6 · con calma* — a tiny example: a list of two shopping items written as JSON, shown next to what the browser displays. Ends with «¿Siguiente paso o sigues sin entenderlo?».
+**Assistant:** *Paso 4 de 6 · simplificado* — a tiny example: a list of two shopping items written as JSON, shown next to what the browser displays. Ends with «¿Siguiente paso o sigues sin entenderlo?».
 
 **User:** Sigo sin entenderlo
 
-**Assistant:** *Paso 4 de 6 · con calma* — something to try: change 'Comprar pan' to another word, restart, reload /tareas and watch it change. Ends with «¿Siguiente paso o sigues sin entenderlo?».
+**Assistant:** *Paso 4 de 6 · simplificado* — something to try: change 'Comprar pan' to another word, restart, reload /tareas and watch it change. Ends with «¿Siguiente paso o sigues sin entenderlo?».

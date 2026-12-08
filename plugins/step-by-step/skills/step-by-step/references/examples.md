@@ -94,7 +94,7 @@ Esta reacción nos dirá cuántos moles de agua salen de cada mol de hidrógeno.
 They reply **No lo entiendo**: the same step again, much simpler and calmer, from something they already know.
 
 ```
-*Paso 2 de 4 · con calma*
+*Paso 2 de 4 · simplificado*
 
 Vamos con calma, con piezas de LEGO:
 - Tienes **4 piezas H** y **2 piezas O**.

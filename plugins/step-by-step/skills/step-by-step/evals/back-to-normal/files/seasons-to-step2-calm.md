@@ -26,7 +26,7 @@ Además, si mandara la distancia, sería verano **en toda la Tierra a la vez**. 
 **User:** No lo entiendo
 
 **Assistant:**
-*Paso 2 de 5 · con calma*
+*Paso 2 de 5 · simplificado*
 
 Vamos con calma:
 - La Tierra está **casi igual de lejos** del Sol todo el año.
