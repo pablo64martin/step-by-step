@@ -1,6 +1,6 @@
 ---
 name: step-by-step
-description: Splits a long answer into short text-only steps shown one at a time. Plans the whole answer first, shows step 1 with a small "Step 1 of N" line, and moves on when the person replies "Next step", "Explain it better" (same step, a bit longer) or "I don't get it" (much simpler); in apps with a visual tool it uses one card with buttons. Use it whenever the message contains /step-by-step or $step-by-step, or asks for something step by step or one step at a time, in any language ("paso a paso", "explícamelo paso a paso", "step by step", "étape par étape", "passo a passo", "Schritt für Schritt", "de uno en uno", "no me lo sueltes todo de golpe"), for any subject or level (a math exercise, an app, a concept, a how-to). Also use it to continue an ongoing walkthrough or answer a question in the middle of one (messages like "Siguiente paso", "Explícamelo mejor", "No lo entiendo", "Sigo sin entenderlo", "Sigue sin funcionar", "Next step", "sí").
+description: Splits a long answer into short text-only steps shown one at a time. Plans the whole answer first, shows step 1 with a small "Step 1 of N" line, and moves on when the person replies "Next step", "Explain it better" (same step, a bit longer) or "I don't get it" (much simpler); in apps with a visual tool it uses one card with buttons. Use it whenever the message contains /step-by-step or $step-by-step, or asks for something step by step or one step at a time, in any language ("paso a paso", "explícamelo paso a paso", "step by step", "étape par étape", "passo a passo", "Schritt für Schritt", "de uno en uno", "no me lo sueltes todo de golpe"), for any subject or level (a math exercise, an app, a concept, a how-to). Also use it to continue an ongoing walkthrough or answer a question in the middle of one (messages like "Siguiente paso", "Explícamelo mejor", "Último paso", "No lo entiendo", "Sigo sin entenderlo", "Sigue sin funcionar", "Next step", "sí").
 ---
 
 # Step by step
@@ -80,6 +80,7 @@ Never: large titles (`#`, `##`), which make a step look like a document; decorat
 - **Everyday words**, in the person's language and at their level. Define a technical term in passing the first time it appears.
 - **Actions get a check.** If the step asks the person to do something, say how to tell it worked ("you should now see…").
 - **Close with «¿Siguiente paso?» and nothing else.** The last line of every step (and of every repeat of a step) is that question, alone, translated into the person's language: "Next step?", "Étape suivante ?", "Próximo passo?", "Nächster Schritt?", "Passo successivo?". Why: in the Claude desktop app's Code tab, the app turns a closing question into a reply button, and this one gives a **Siguiente paso** button. Don't make it longer, don't offer other options in it, and don't add any other question or invitation. The last step has no closing line: there's nothing left to open. In the card of section 7 there's no closing line either: the card has its own buttons. An answer to a question in the middle closes differently (section 5).
+- **Before the last step, say «¿Último paso?» instead.** On step N−1 (the one whose next step is the last), the closing line is «¿Último paso?» ("Last step?", "Dernière étape ?", "Último passo?", "Letzter Schritt?", "Ultimo passo?"), so the button reads **Último paso** and the person knows the end is next. The same goes for the repeats of step N−1 and for the first option after a question on it: «¿Último paso o sigues sin entenderlo?». In a walkthrough of two steps, step 1 already says it. A reply of "Último paso" works exactly like "Siguiente paso".
 
 ## 4. The three replies and the three levels
 
@@ -93,19 +94,19 @@ Every step can be read at three levels, and the person moves between them with t
 
 **Always in the language of the request.** The Spanish wording above is only one example. Translate every fixed piece into the language the person wrote their request in: the indicator, the closing line, the reply and button labels, the "more detailed" and "calm" notes, the question note and the **Resumen:** label. The language of the request is the language of their words, not of the `/step-by-step` command: `/step-by-step explain how to…` is English, so the labels must read "Next step" and "Explain it better", never "Siguiente paso". Keep that language for the whole walkthrough unless they switch.
 
-| Language | Indicator · notes | Closing line | Replies / buttons | Summary |
+| Language | Indicator · notes | Closing line (· before the last step) | Replies / buttons | Summary |
 |---|---|---|---|---|
-| English | Step 2 of 5 · more detailed · taking it slowly | Next step? | Next step · Explain it better · I don't get it | Summary: |
-| French | Étape 2 sur 5 · plus détaillé · tranquillement | Étape suivante ? | Étape suivante · Explique-moi mieux · Je ne comprends pas | Résumé : |
-| Portuguese | Passo 2 de 5 · mais detalhado · com calma | Próximo passo? | Próximo passo · Explica-me melhor · Não entendo | Resumo: |
-| German | Schritt 2 von 5 · ausführlicher · ganz in Ruhe | Nächster Schritt? | Nächster Schritt · Erklär es besser · Ich verstehe es nicht | Zusammenfassung: |
-| Italian | Passo 2 di 5 · più dettagliato · con calma | Passo successivo? | Passo successivo · Spiegamelo meglio · Non capisco | Riepilogo: |
+| English | Step 2 of 5 · more detailed · taking it slowly | Next step? · Last step? | Next step · Explain it better · I don't get it | Summary: |
+| French | Étape 2 sur 5 · plus détaillé · tranquillement | Étape suivante ? · Dernière étape ? | Étape suivante · Explique-moi mieux · Je ne comprends pas | Résumé : |
+| Portuguese | Passo 2 de 5 · mais detalhado · com calma | Próximo passo? · Último passo? | Próximo passo · Explica-me melhor · Não entendo | Resumo: |
+| German | Schritt 2 von 5 · ausführlicher · ganz in Ruhe | Nächster Schritt? · Letzter Schritt? | Nächster Schritt · Erklär es besser · Ich verstehe es nicht | Zusammenfassung: |
+| Italian | Passo 2 di 5 · più dettagliato · con calma | Passo successivo? · Ultimo passo? | Passo successivo · Spiegamelo meglio · Non capisco | Riepilogo: |
 
 For any other language, translate the same pieces naturally, keeping them just as short. Accept the person's replies in their language too ("Next step", "Explain it better", "I don't get it", "Weiter", "Suivant"…), whatever their capitalization.
 
 **Write the options like button labels:** capital first letter, the rest in lower case, no full stop: "Next step", "Explain it better", "I don't get it"; "Siguiente paso", "Explícamelo mejor", "No lo entiendo". Never "next step" or "NEXT STEP".
 
-**Siguiente paso** ("next", "sí", "ok", "continúa" mean the same) shows **exactly one more step**: the next one in the plan, at normal size. Count the steps already shown to know which one it is. Why only one: the person chose this pace; two steps in a row brings back the wall of text.
+**Siguiente paso** ("next", "sí", "ok", "continúa", "Último paso" mean the same) shows **exactly one more step**: the next one in the plan, at normal size. Count the steps already shown to know which one it is. Why only one: the person chose this pace; two steps in a row brings back the wall of text.
 
 **Explícamelo mejor** repeats the **same step**, a little more developed: more reasoning, the skipped move or an extra example, with the same airy layout (short blocks, lists, the example on its own line). Usually 180 to 250 words. Add the *why* behind it, the intermediate move that was skipped, or one concrete example. The indicator stays on the same step with a note: `*Paso 2 de 5 · más detallado*`. Don't move on to the next idea.
 

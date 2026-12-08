@@ -31,7 +31,7 @@ If the plan has more than 8 steps, split it into **parts** of at most 8 steps, e
 
 ## The card
 
-Fill in the `steps` array, and translate **every label in `L`** into the language of the request (the table in SKILL.md section 4 has the usual wording). The Spanish labels in the template are only an example: for a request in English, the buttons must read "Next step", "Explain it better" and "I don't get it", and the indicator "Step 3 of 5". Keep everything else as it is. Each step is `[normal, más detallado, con calma]`, each an HTML string using the tags listed above. Use the template's ids and class names as given.
+Fill in the `steps` array, and translate **every label in `L`** into the language of the request (the table in SKILL.md section 4 has the usual wording). The Spanish labels in the template are only an example: for a request in English, the buttons must read "Next step", "Last step" (on the step before the last), "Explain it better" and "I don't get it", and the indicator "Step 3 of 5". Keep everything else as it is. Each step is `[normal, más detallado, con calma]`, each an HTML string using the tags listed above. Use the template's ids and class names as given.
 
 ```html
 <h2 class="sr-only">Explicación paso a paso: TEMA</h2>
@@ -51,7 +51,7 @@ Fill in the `steps` array, and translate **every label in `L`** into the languag
 <div id="btns" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px"></div>
 </div>
 <script>
-const L={step:"Paso",of:"de",more:" · más detallado",calm:" · con calma",next:"Siguiente paso",better:"Explícamelo mejor",lost:"No lo entiendo",partEnd:""};
+const L={step:"Paso",of:"de",more:" · más detallado",calm:" · con calma",next:"Siguiente paso",final:"Último paso",better:"Explícamelo mejor",lost:"No lo entiendo",partEnd:""};
 const FIRST=1, TOTAL=5;
 const steps=[
  ["<p>normal</p>","<p>más detallado</p>","<ul><li>con calma</li></ul>"]
@@ -65,7 +65,7 @@ function render(){
  const last=i===steps.length-1, end=document.getElementById('end');
  end.style.display=(last&&L.partEnd)?'block':'none'; end.innerHTML=L.partEnd;
  const B=document.getElementById('btns');B.innerHTML='';
- if(!last)B.appendChild(mk(L.next,()=>{i++;lv=0;render()}));
+ if(!last)B.appendChild(mk(k===TOTAL-1?L.final:L.next,()=>{i++;lv=0;render()}));
  B.appendChild(lv===0?mk(L.better,()=>{lv=1;render()}):mk(L.lost,()=>{lv=2;render()}));
 }
 render();

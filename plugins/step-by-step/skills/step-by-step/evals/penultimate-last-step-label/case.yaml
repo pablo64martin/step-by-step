@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: penultimate-last-step-label
+expected_outcome: |
+  After 'Siguiente paso', Claude shows step 4 of 5, the one before the last (setting up the integral of the difference between 1 and 4, without the final result), and ends with the line '¿Último paso?' alone instead of '¿Siguiente paso?'.
