@@ -11,7 +11,9 @@ The full plan, worked out before writing anything: (1) what is asked, what we kn
 ```
 *Paso 1 de 4*
 
-Queremos saber **cuántos gramos de agua** salen de **4 g de hidrógeno**. El truco es que las reacciones se cuentan en **moles**, no en gramos, así que haremos: gramos → moles → reacción → gramos.
+Queremos saber **cuántos gramos de agua** salen al quemar **4 g de hidrógeno**. El hidrógeno reacciona con el oxígeno del aire y forma agua, así que el agua sale del hidrógeno que tenemos.
+
+El truco es que las reacciones químicas se cuentan en **moles**, no en gramos. Un mol es un «paquete» con siempre el mismo número de partículas, como una docena pero enorme. Por eso el camino será: pasar los gramos de hidrógeno a moles, ver en la **reacción ajustada** cuántos moles de agua salen, y volver a gramos al final.
 ```
 
 Note what step 1 *doesn't* do: it doesn't balance the reaction or calculate anything. It only frames the problem.
@@ -25,7 +27,9 @@ Plan: (1) diagnosis and plan · (2) move status updates out of the meeting · (3
 ```
 *Step 1 of 5*
 
-Most of the overrun comes from one place: **status updates** that could be written down. The plan is to **take those out first**, then give what's left a clear shape: an agenda, a timebox and someone who keeps time.
+Most of the overrun comes from one place: **status updates** that could be written down. When each person reports in turn, half the meeting is people listening to things they could have read in two minutes, and the real discussion starts late and runs over.
+
+The plan is to **take those updates out first**, so the meeting only holds what needs people in the same room. Then we give what's left a clear shape: a **written agenda** with an owner for each item, a **timebox** for each topic, and someone who keeps time. Finally we try it for three weeks and check whether it actually ends on time.
 ```
 
 ## 3. A question in the middle (Spanish)
@@ -35,7 +39,9 @@ After step 2 (the balanced reaction 2 H₂ + O₂ → 2 H₂O), the person asks:
 ```
 *Pregunta · vamos por el paso 2 de 4*
 
-Porque **los átomos no aparecen ni desaparecen**. A la derecha hay 2 H₂O, con 4 átomos de H, así que a la izquierda también hacen falta **4 H**, es decir, 2 H₂.
+Porque **los átomos no aparecen ni desaparecen** en una reacción: solo se recolocan. Lo que hay a la izquierda tiene que estar también a la derecha.
+
+A la derecha hay 2 H₂O, y cada una lleva 2 átomos de H: en total, **4 H**. Una sola molécula de H₂ solo aporta 2, así que hacen falta **dos**, es decir, 2 H₂. Ese número delante no cambia la sustancia: solo dice cuántas moléculas participan.
 ```
 
 The counter doesn't move: a question isn't a step.
@@ -47,9 +53,11 @@ Step 2 of the hydrogen problem was the balanced reaction. The person replies **E
 ```
 *Paso 2 de 4 · más detallado*
 
-En una reacción **los átomos no se crean ni se destruyen**, solo se recolocan. Por eso hay que **ajustarla**: poner números delante de cada sustancia para que haya los mismos átomos a cada lado.
+En una reacción **los átomos no se crean ni se destruyen**, solo se recolocan. Por eso hay que **ajustarla**: poner números delante de cada sustancia para que haya los mismos átomos a cada lado. Esos números se llaman coeficientes, y nunca cambian la fórmula de la sustancia, solo cuántas moléculas hay.
 
-Si escribimos H₂ + O₂ → H₂O, a la izquierda hay 2 O y a la derecha solo 1. Con **2 H₂ + O₂ → 2 H₂O** cuadran los 4 H y los 2 O.
+Si escribimos H₂ + O₂ → H₂O, contamos: a la izquierda hay 2 O y a la derecha solo 1. Falta un oxígeno, así que ponemos un 2 delante del agua: 2 H₂O. Ahora hay 2 O a cada lado, pero a la derecha hay 4 H y a la izquierda solo 2. Lo arreglamos con un 2 delante del hidrógeno.
+
+Queda **2 H₂ + O₂ → 2 H₂O**: 4 H y 2 O a cada lado. Esta reacción nos dirá cuántos moles de agua salen de cada mol de hidrógeno.
 ```
 
 They reply **No lo entiendo**: the same step again, much simpler and calmer, from something they already know.
@@ -61,6 +69,7 @@ Vamos con calma, con piezas de LEGO:
 - Tienes **4 piezas H** y **2 piezas O**.
 - Cada «agua» se hace con **2 H y 1 O**.
 - Con lo que tienes salen **2 aguas**, y no sobra ninguna pieza.
+- No has perdido ni ganado piezas: solo las has **recolocado**.
 - Eso es lo que dice 2 H₂ + O₂ → 2 H₂O: **las piezas de un lado son las mismas que las del otro**.
 ```
 
@@ -79,7 +88,9 @@ From then on the indicator says "of 6".
 ```
 *Paso 4 de 4*
 
-Cada mol de agua pesa **18 g**, así que 2 mol × 18 g/mol = **36 g de agua**.
+Ya sabemos que se forman **2 moles de agua**. Para volver a gramos usamos la masa de un mol de agua: 2 g del hidrógeno más 16 g del oxígeno, es decir, **18 g**.
+
+Multiplicamos: 2 mol × 18 g/mol = **36 g de agua**. Tiene sentido: el agua pesa más que el hidrógeno del que salió, porque se le ha sumado el oxígeno del aire.
 
 **Resumen:** 4 g de H₂ → 2 mol → 2 mol de H₂O → 36 g. La clave fue pasar a moles para poder usar la reacción.
 ```
@@ -96,4 +107,4 @@ The summary closes the walkthrough.
 10% of 80 is **8**, and 5% is half of that, **4**. So 15% of 80 is **12**.
 ```
 
-One step is the honest size here. Don't invent a "step 1: understand percentages" to make it look like a process. With a single step there's no separate summary: the step is the summary.
+One short step is the honest size here: the length guide is for real steps, not for padding. Don't invent a "step 1: understand percentages" to make it look like a process. With a single step there's no separate summary: the step is the summary.

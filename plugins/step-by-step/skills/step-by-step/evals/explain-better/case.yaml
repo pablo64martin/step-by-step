@@ -1,4 +1,4 @@
 schema_version: "1.1"
 name: explain-better
 expected_outcome: |
-  Claude repeats step 2 (the distance changes only about 3 per cent) a bit more developed, about 100-120 words, with the indicator '*Paso 2 de 5 · más detallado*', without moving to step 3. No closing question.
+  Claude repeats step 2 (the distance changes only about 3 per cent) a bit more developed, about 180-200 words, with the indicator '*Paso 2 de 5 · más detallado*', without moving to step 3. No closing question.

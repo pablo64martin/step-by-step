@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-The answer is short: about 70 words or fewer.
+The answer is a short paragraph or two: about 120 words or fewer.

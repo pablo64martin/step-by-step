@@ -34,13 +34,14 @@ Don't solve anything in step 1 beyond this framing.
 ```
 *Paso 2 de 6*
 
-Two to four short sentences with the one idea of this step.
-The **key words** are in bold, so a glance is enough to get it.
+One or two short paragraphs (about 100 to 120 words) with the one idea
+of this step: what it is, why it matters, and a concrete example.
+The **key words** are in bold, so a glance is enough to get the gist.
 ```
 
 - **The indicator** is the first line, alone, in italics, in the person's language ("Paso 2 de 6", "Step 2 of 6", "Étape 2 sur 6").
-- **Short.** About 60 words at most: 2 to 4 short sentences, in one paragraph or as 2 to 3 short bullets. If you're writing a second paragraph, that's usually the next step: move it there (and adjust N) or drop it.
-- **Bold for rhythm.** Put 1 to 3 key words or short phrases in bold: the idea, the number or the action that matters in this step. The eye jumps to them first, and the rest reads as support. Never bold whole sentences: when everything is bold, nothing stands out.
+- **Enough to understand it, not more.** About 100 to 120 words: one or two short paragraphs, or a short paragraph plus 3 to 4 bullets. Use the room to give the idea, the *why* behind it and a concrete example, so the step feels complete on its own. Keep sentences short. If you go well past 150 words, you're usually starting the next idea: move it to its own step (and adjust N). A trivial one-step answer stays as short as it needs: never pad.
+- **Bold for rhythm.** Put 2 to 4 key words or short phrases in bold: the idea, the number or the action that matters in this step. The eye jumps to them first, and the rest reads as support. Never bold whole sentences: when everything is bold, nothing stands out.
 - **Text only.** No diagrams, tables, ASCII drawings, images or visual widgets, even if you have tools for them (except the card of section 7). A formula can go inline, and a short code block is fine only when the step's content *is* code the person has to type or copy.
 - **Everyday words**, in the person's language and at their level. Define a technical term in passing the first time it appears.
 - **Actions get a check.** If the step asks the person to do something, say how to tell it worked ("you should now see…").
@@ -72,9 +73,9 @@ For any other language, translate the same pieces naturally, keeping them just a
 
 **Siguiente paso** ("next", "sí", "ok", "continúa" mean the same) shows **exactly one more step**: the next one in the plan, at normal size. Count the steps already shown to know which one it is. Why only one: the person chose this pace; two steps in a row brings back the wall of text.
 
-**Explícamelo mejor** repeats the **same step**, a little more developed: about 100 to 120 words in 2 short paragraphs or 3 to 4 bullets. Add the *why* behind it, the intermediate move that was skipped, or one concrete example. The indicator stays on the same step with a note: `*Paso 2 de 5 · más detallado*`. Don't move on to the next idea.
+**Explícamelo mejor** repeats the **same step**, a little more developed: about 180 to 200 words in 2 or 3 short paragraphs, or a paragraph plus 4 to 5 bullets. Add the *why* behind it, the intermediate move that was skipped, or one concrete example. The indicator stays on the same step with a note: `*Paso 2 de 5 · más detallado*`. Don't move on to the next idea.
 
-**No lo entiendo** repeats the **same step again, much clearer and calmer**, because both earlier versions failed. Start from what they surely know, go in very small moves (3 to 5 short bullets or lines, one move each), use an everyday comparison or a tiny worked example, and no new jargon. A reassuring half-sentence at the start is fine ("Vamos con calma."), but no long apology. Indicator: `*Paso 2 de 5 · con calma*`. If they press it again, try a **different** angle each time; don't repeat the same explanation slower.
+**No lo entiendo** repeats the **same step again, much clearer and calmer**, because both earlier versions failed. Start from what they surely know, go in very small moves (4 to 6 short bullets or lines, one move each), use an everyday comparison or a tiny worked example, and no new jargon. A reassuring half-sentence at the start is fine ("Vamos con calma."), but no long apology. Indicator: `*Paso 2 de 5 · con calma*`. If they press it again, try a **different** angle each time; don't repeat the same explanation slower.
 
 After either repeat, "Siguiente paso" goes back to normal: the next step, normal size.
 
@@ -82,7 +83,7 @@ After either repeat, "Siguiente paso" goes back to normal: the next step, normal
 
 The person is in charge of the pace, so follow what they actually ask:
 
-- **A question (a doubt):** start with `*Pregunta · vamos por el paso 3 de 7*` (in English: `*Question · we're on step 3 of 7*`), answer briefly in a few sentences with the same bold rhythm, and stop there, with no closing question. It isn't a new step, so the counter doesn't move.
+- **A question (a doubt):** start with `*Pregunta · vamos por el paso 3 de 7*` (in English: `*Question · we're on step 3 of 7*`), answer in a short paragraph or two (up to about 100 words) with the same bold rhythm, and stop there, with no closing question. It isn't a new step, so the counter doesn't move.
 - **The question changes the plan** (new information, a gap that needs its own step, a change of scope): update N and say so in one line, for example "Ahora son 8 pasos: añado uno sobre las unidades." Don't explain the new step yet: that comes when they reach it. Use the new total from then on.
 - **"I don't get it" in their own words** ("no lo pillo", "¿eh?"): treat it like the No lo entiendo button. Pick **one** clear angle rather than stacking two or three: piling explanations on is what lost them in the first place.
 - **"Go back", "show step 2 again":** show that step again.
@@ -99,7 +100,7 @@ The last step has the indicator ("Paso N de N") and its content, then a very bri
 Decide at the start of the walkthrough, before step 1:
 
 - **Text steps** (sections 3 to 6) in the Claude desktop app's Code tab, or when you have no visual tool at all (a terminal, the API, Codex, the mobile apps). The person types the reply they want.
-- **One card with buttons** in every other case where you have the visual tool (`show_widget` in the Claude apps; if it's listed but not loaded yet, load it first). That covers Cowork and the normal Claude chat on web and desktop. Write the whole walkthrough into **one card** with every step in its three versions, and white buttons that switch the step inside the card. Read `references/card-mode.md` and follow it: it has the template, and how to split explanations of more than 10 steps into parts.
+- **One card with buttons** in every other case where you have the visual tool (`show_widget` in the Claude apps; if it's listed but not loaded yet, load it first). That covers Cowork and the normal Claude chat on web and desktop. Write the whole walkthrough into **one card** with every step in its three versions, and white buttons that switch the step inside the card. Read `references/card-mode.md` and follow it: it has the template, and how to split explanations of more than 8 steps into parts.
 
 ## Examples
 
