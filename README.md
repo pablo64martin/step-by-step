@@ -3,7 +3,7 @@
 A skill for Claude and OpenAI Codex that walks the user through any explanation, solution or plan **one small step at a time** instead of all at once.
 
 - Plans the whole answer first, then shows only step 1 with a small *Step 1 of N* line.
-- Text only: each step is a few short sentences with the key words in **bold**, no diagrams or widgets.
+- Airy written steps: short blocks, lists and **bold**, plus quotes, small titles, code blocks, emoji or a small table only when they help. No diagrams or widgets.
 - No question at the end of each step: the person replies **Next step**, **Explain it better** (the same step, a bit longer) or **I don't get it** (a much simpler, calmer version). Where the app can show visuals (Cowork, Claude chat), one card holds every step with white buttons.
 - Questions in the middle get a short answer without advancing; the last step ends with a brief summary.
 - Works for any subject, level and language. Instructions are in English; Claude answers in the user's language.

@@ -14,7 +14,7 @@ Use this mode when SKILL.md section 7 picks it: you have the visual tool (`show_
    - **con calma**: 4 to 6 very short bullets, one small move each, an everyday comparison, no jargon.
    The last step's three versions each end with the **Resumen:** line.
 4. Keep every version **airy**, as in SKILL.md section 3: short `<p>` blocks of at most two short sentences, a `<ul>` list for three or more things, and the example in its own `<p>`. Never one long paragraph.
-5. Text only inside the card: paragraphs, short bullets and bold. No drawings, tables or images. Write math with Unicode (x², √, ∫, →), because LaTeX doesn't render inside the card.
+5. Inside the card use HTML for the same formats: `<p>`, `<ul>`/`<ol>` with `<li>` (no trailing commas), `<b>`, `<i>`, `<code>`, `<blockquote>` for the example or result, `<h4>` for a small title, `<s>` for a mistake, meaningful emoji. Use them only when they help, as in SKILL.md section 3. No drawings or images. Write math with Unicode (x², √, ∫, →), because LaTeX doesn't render inside the card.
 
 ## Bigger explanations
 
@@ -31,14 +31,17 @@ If the plan has more than 8 steps, split it into **parts** of at most 8 steps, e
 
 ## The card
 
-Fill in the `steps` array, and translate **every label in `L`** into the language of the request (the table in SKILL.md section 4 has the usual wording). The Spanish labels in the template are only an example: for a request in English, the buttons must read "Next step", "Explain it better" and "I don't get it", and the indicator "Step 3 of 5". Keep everything else as it is. Each step is `[normal, más detallado, con calma]`, each an HTML string with `<p>`, `<ul><li>` and `<b>` only. Use the template's ids and class names as given.
+Fill in the `steps` array, and translate **every label in `L`** into the language of the request (the table in SKILL.md section 4 has the usual wording). The Spanish labels in the template are only an example: for a request in English, the buttons must read "Next step", "Explain it better" and "I don't get it", and the indicator "Step 3 of 5". Keep everything else as it is. Each step is `[normal, más detallado, con calma]`, each an HTML string using the tags listed above. Use the template's ids and class names as given.
 
 ```html
 <h2 class="sr-only">Explicación paso a paso: TEMA</h2>
 <style>
 #sbs p{margin:0 0 10px;font-size:16px;line-height:1.7;color:var(--text-primary)}
-#sbs ul{margin:0 0 10px;padding-left:20px;font-size:16px;line-height:1.7;color:var(--text-primary)}
+#sbs ul,#sbs ol{margin:0 0 10px;padding-left:20px;font-size:16px;line-height:1.7;color:var(--text-primary)}
 #sbs b{font-weight:500}
+#sbs blockquote{margin:0 0 10px;padding:4px 12px;border-left:2px solid var(--border-strong);border-radius:0;color:var(--text-secondary)}
+#sbs h4{font-size:15px;font-weight:500;margin:12px 0 6px}
+#sbs code{font-family:var(--font-mono);font-size:14px;background:var(--bg-neutral);padding:1px 4px;border-radius:4px}
 .sbsbtn{background:#ffffff;color:#1f1e1d;border:0.5px solid rgba(0,0,0,0.25);border-radius:var(--radius);padding:10px 18px;min-height:44px;font-size:15px;font-weight:500;cursor:pointer}
 </style>
 <div id="sbs" style="padding:0.5rem 0">

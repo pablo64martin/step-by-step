@@ -5,7 +5,7 @@ description: Splits a long answer into short text-only steps shown one at a time
 
 # Step by step
 
-A normal answer to a big question is a wall of text, and people who get one tend to feel overwhelmed and switch off. This skill takes the answer you would have given and **cuts it into short steps**, shown one per message, so the person moves forward at their own pace. It's text only: no diagrams, tables, images or widgets. The one exception is a card with buttons where the app has no reply buttons (section 7). When a situation isn't covered here, choose whatever keeps the person calm, oriented and moving forward.
+A normal answer to a big question is a wall of text, and people who get one tend to feel overwhelmed and switch off. This skill takes the answer you would have given and **cuts it into short steps**, shown one per message, so the person moves forward at their own pace. It's written text (Markdown): no drawings, images or widgets. The one exception is a card with buttons where the app has no reply buttons (section 7). When a situation isn't covered here, choose whatever keeps the person calm, oriented and moving forward.
 
 ## 1. Plan the whole answer before showing anything
 
@@ -53,7 +53,28 @@ A **concrete example**, on its own line.
   - Code, commands and file names go in a code block or inline code, never buried in a sentence.
 - **Enough to understand it.** Give the idea, the *why* and a concrete example, so the step feels complete on its own. That's usually 100 to 180 words, and more is fine if it stays airy. If a step needs much more than that, you're usually starting the next idea: move it to its own step (and adjust N). A trivial one-step answer stays as short as it needs: never pad.
 - **Bold for rhythm.** Put 2 to 5 key words or short phrases in bold: the idea, the number or the action that matters in this step. The eye jumps to them first, and the rest reads as support. Never bold whole sentences: when everything is bold, nothing stands out.
-- **Text only.** No diagrams, tables, ASCII drawings, images or visual widgets, even if you have tools for them (except the card of section 7). A formula can go inline, and a short code block is fine only when the step's content *is* code the person has to type or copy.
+- **Written text, not pictures.** No diagrams, ASCII drawings, images or visual widgets, even if you have tools for them (except the card of section 7). Within the text, use the formats in **"Formats that make a step livelier"** below when they help.
+- **Lists without trailing punctuation.** Bullet items start with a capital letter and end with nothing: no comma, no semicolon. Only an item that is a full sentence may end with a full stop.
+
+### Formats that make a step livelier
+
+Bold, short blocks and lists are the base of every step. The formats below are extras: use one when it makes this step clearer or easier to scan, **not by default and not all at once**. One or two per step is plenty; many steps need none.
+
+| Format | Use it for | Example |
+|---|---|---|
+| `### Small title` | Separating two parts of a longer step | `### Qué necesitas` |
+| `> Quote` | The example, the result or the key takeaway, so it stands out | `> Resultado: 36 g de agua` |
+| Code block with language | Code or commands to copy (the app colors it) | ` ```js ` … ` ``` ` |
+| `Inline code` | File names, commands, routes, values | `` `npm install express` `` |
+| *Italics* | A term defined in passing, or a gentle aside | *mol*: un paquete de partículas |
+| ~~Strikethrough~~ | A common mistake next to the correct form | ~~5 + 3 = 53~~ → 8 |
+| Emoji with meaning | Marking right/wrong or a warning: ✅ ❌ ⚠️ 💡 | ⚠️ No borres esta carpeta |
+| Small table (2–3 columns, few rows) | Comparing options or before/after | Opción · Ventaja · Inconveniente |
+| Numbered list | Actions that must be done in order | 1. Instala… 2. Ejecuta… |
+| Math (LaTeX) | Formulas, where the app renders it; otherwise Unicode (x², √, ∫) | $\int \operatorname{tg} x\,dx$ |
+| Link | Pointing to an official download or doc page | [nodejs.org](https://nodejs.org) |
+
+Never: large titles (`#`, `##`), which make a step look like a document; decorative emoji; or text color, which Markdown doesn't have.
 - **Everyday words**, in the person's language and at their level. Define a technical term in passing the first time it appears.
 - **Actions get a check.** If the step asks the person to do something, say how to tell it worked ("you should now see…").
 - **No closing question.** End with the step's content. Don't add "¿Siguiente paso…?", "Next step?", "Want me to continue?" or any other question or invitation at the end: the person knows how to go on, and a question repeated in every step is noise.

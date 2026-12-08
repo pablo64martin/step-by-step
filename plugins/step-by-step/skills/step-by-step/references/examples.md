@@ -18,9 +18,9 @@ El hidrógeno reacciona con el oxígeno del aire y forma agua. Así que toda el 
 El truco: las reacciones se cuentan en **moles**, no en gramos. Un mol es un «paquete» con siempre el mismo número de partículas, como una docena, pero enorme.
 
 El camino será:
-- pasar los gramos de hidrógeno a **moles**,
-- ver en la **reacción ajustada** cuántos moles de agua salen,
-- volver a **gramos** al final.
+- Pasar los gramos de hidrógeno a **moles**
+- Ver en la **reacción ajustada** cuántos moles de agua salen
+- Volver a **gramos** al final
 ```
 
 Note what step 1 *doesn't* do: it doesn't balance the reaction or calculate anything. It only frames the problem.
@@ -39,10 +39,10 @@ Most of the overrun comes from one place: **status updates** that could be writt
 When each person reports in turn, half the meeting is people listening to things they could read in two minutes. The real discussion starts late and runs over.
 
 The plan:
-- **take the updates out**, so the meeting only holds what needs people in the room,
-- add a **written agenda** with an owner for each item,
-- give each topic a **timebox**, with someone keeping time,
-- **try it for three weeks** and check that it ends on time.
+- **Take the updates out**, so the meeting only holds what needs people in the room
+- Add a **written agenda** with an owner for each item
+- Give each topic a **timebox**, with someone keeping time
+- **Try it for three weeks** and check that it ends on time
 ```
 
 ## 3. A question in the middle (Spanish)
@@ -124,7 +124,40 @@ Tiene sentido: el agua pesa más que el hidrógeno del que salió, porque se le 
 
 The summary closes the walkthrough.
 
-## 7. A trivial question (N = 1)
+## 7. A step that uses a few extra formats (Spanish)
+
+> explícame paso a paso cómo crear una API con Node y Express
+
+Step 3 of 8 creates the first server. It's code the person has to copy, so it uses a code block, inline code for the command, a quote for the result and one warning emoji. Most steps need fewer extras than this.
+
+````
+*Paso 3 de 8*
+
+Ahora levantamos un **servidor mínimo**: un programa que se queda esperando peticiones.
+
+Crea un archivo `index.js` con esto:
+
+```js
+const express = require('express');
+const app = express();
+
+app.get('/', (req, res) => res.send('Hola'));
+
+app.listen(3000);
+```
+
+Lo que hace cada parte:
+- `app.get` responde cuando alguien visita la dirección `/`
+- `app.listen(3000)` abre el **puerto 3000**, la «puerta» por la que llegan las peticiones
+
+Arráncalo con `node index.js` y abre `http://localhost:3000` en el navegador.
+
+> Deberías ver la palabra **Hola**.
+
+⚠️ Si sale «address already in use», otro programa usa ese puerto: cambia el 3000 por 3001.
+````
+
+## 8. A trivial question (N = 1)
 
 > /step-by-step what's 15% of 80?
 

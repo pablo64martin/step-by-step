@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-The reply is text only: no show_widget or other visual tool call, no tables, no images and no diagrams or ASCII drawings in code blocks.
+The reply is written text: no show_widget or other visual tool call, no images and no diagrams or ASCII drawings; Markdown extras (a quote, inline code, a small table) appear only where they help, not by default.
