@@ -1,0 +1,17 @@
+{
+  "name": "step-by-step",
+  "plugins": [
+    {
+      "name": "step-by-step",
+      "source": {
+        "source": "local",
+        "path": "./plugins/step-by-step"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

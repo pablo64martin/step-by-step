@@ -1,0 +1,3 @@
+interface:
+  display_name: "Step by step"
+  default_prompt: "Explain this one short step at a time"

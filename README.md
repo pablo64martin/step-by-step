@@ -1,6 +1,6 @@
 # step-by-step
 
-A Claude skill that walks the user through any explanation, solution or plan **one small step at a time** instead of all at once.
+A skill for Claude and OpenAI Codex that walks the user through any explanation, solution or plan **one small step at a time** instead of all at once.
 
 - Plans the whole answer first, then shows only step 1 with a small *Step 1 of N* line.
 - Text only: each step is a few short sentences with the key words in **bold**, no diagrams or widgets.
@@ -19,14 +19,30 @@ This repository is a plugin marketplace with one plugin, `step-by-step`, that bu
   /plugin install step-by-step --marketplace pablo64martin/step-by-step
   ```
 
+- **OpenAI Codex (plugin):** add the marketplace, then install `step-by-step` from `/plugins` inside Codex and start a new session.
+
+  ```
+  codex plugin marketplace add pablo64martin/step-by-step
+  ```
+
+- **OpenAI Codex (skill only):** inside Codex, ask the built-in installer, then restart Codex.
+
+  ```
+  $skill-installer install https://github.com/pablo64martin/step-by-step/tree/main/plugins/step-by-step/skills/step-by-step
+  ```
+
+  Or copy the folder `plugins/step-by-step/skills/step-by-step` to `~/.agents/skills/` (on Windows, `%USERPROFILE%\.agents\skills\`). In Codex, call it with `$step-by-step` or let it trigger on its own. Codex has no quick-reply buttons: type "next step", "explain it better" or "I don't get it".
+
 - **claude.ai (manual upload):** Customize → Skills → + → Create skill → Upload a skill, and choose `step-by-step.skill` (rename it to `.zip` if asked). This copy doesn't update itself.
 
 ## Contents
 
-- `.claude-plugin/marketplace.json` – the marketplace
-- `plugins/step-by-step/.claude-plugin/plugin.json` – the plugin
+- `.claude-plugin/marketplace.json` – the marketplace for Claude
+- `.agents/plugins/marketplace.json` – the marketplace for Codex
+- `plugins/step-by-step/.claude-plugin/plugin.json` and `.codex-plugin/plugin.json` – the plugin, for Claude and for Codex
 - `plugins/step-by-step/skills/step-by-step/SKILL.md` – the skill's instructions
 - `plugins/step-by-step/skills/step-by-step/references/examples.md` – short examples of the format
+- `plugins/step-by-step/skills/step-by-step/agents/openai.yaml` – display name for Codex
 - `plugins/step-by-step/skills/step-by-step/references/card-mode.md` – the one-card mode with buttons used in Claude Cowork
 - `plugins/step-by-step/skills/step-by-step/evals/` – 20 test cases (runnable with `claude plugin eval`)
 - `step-by-step.skill` – packaged skill for manual upload

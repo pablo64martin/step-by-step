@@ -1,0 +1,8 @@
+{
+  "name": "step-by-step",
+  "description": "Splits a long answer into short text-only steps, shown one at a time, with Next step / Explain it better / I don't get it replies.",
+  "author": {
+    "name": "pablo64martin"
+  },
+  "skills": "./skills/"
+}
