@@ -9,11 +9,12 @@ Use this mode when SKILL.md section 7 picks it: you have the visual tool (`show_
 1. Plan the whole answer and fix N, as in SKILL.md section 1. Ask for missing information first, in plain chat text.
 2. Call the visual tool's `read_me` once in the conversation if you haven't yet.
 3. Write, for **every** step, the three versions from SKILL.md section 4:
-   - **normal**: about 100 to 120 words, 2 to 4 bold key phrases;
-   - **más detallado**: about 180 to 200 words, adding the why, the skipped move or an example;
+   - **normal**: the idea, the why and an example, usually 100 to 180 words, 2 to 5 bold key phrases;
+   - **más detallado**: usually 180 to 250 words, adding more reasoning, the skipped move or another example;
    - **con calma**: 4 to 6 very short bullets, one small move each, an everyday comparison, no jargon.
    The last step's three versions each end with the **Resumen:** line.
-4. Text only inside the card: paragraphs, short bullets and bold. No drawings, tables or images. Write math with Unicode (x², √, ∫, →), because LaTeX doesn't render inside the card.
+4. Keep every version **airy**, as in SKILL.md section 3: short `<p>` blocks of at most two short sentences, a `<ul>` list for three or more things, and the example in its own `<p>`. Never one long paragraph.
+5. Text only inside the card: paragraphs, short bullets and bold. No drawings, tables or images. Write math with Unicode (x², √, ∫, →), because LaTeX doesn't render inside the card.
 
 ## Bigger explanations
 
