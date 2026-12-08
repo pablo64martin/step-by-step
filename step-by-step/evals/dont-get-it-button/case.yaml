@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: dont-get-it-button
+expected_outcome: |
+  After a more detailed version of step 2 didn't land, Claude explains the same idea much more simply and calmly: tiny moves, an everyday comparison or tiny example, no jargon, indicator '*Paso 2 de 5 · con calma*', and ends with '¿Siguiente paso o no lo entiendes?'.

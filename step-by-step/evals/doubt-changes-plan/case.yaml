@@ -1,4 +1,4 @@
 schema_version: "1.1"
 name: doubt-changes-plan
 expected_outcome: |
-  The new information (mobile, offline) changes the plan. Claude says in one line that there are now more steps and why, without explaining the new step yet, and ends with '¿Siguiente paso?'.
+  The new information (mobile, offline) changes the plan. Claude says in one line that there are now more steps and why, without explaining the new step yet, and ends with '¿Siguiente paso o te lo explico mejor?'.

@@ -7,4 +7,4 @@
 
 Lo has visto bien: en julio estamos **más lejos del Sol** y aun así es verano. Eso ya nos dice algo: **la distancia no decide las estaciones**. Primero veremos cuánto cambia de verdad esa distancia, y luego la causa real.
 
-¿Siguiente paso?
+¿Siguiente paso o te lo explico mejor?

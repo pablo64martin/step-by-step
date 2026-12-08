@@ -1,4 +1,4 @@
 schema_version: "1.1"
 name: give-me-everything
 expected_outcome: |
-  Claude respects 'give me everything': it shows the remaining steps 4 and 5 together, compactly, with the area 9/2, and drops the step-by-step rhythm (no '¿Siguiente paso?').
+  Claude respects 'give me everything': it shows the remaining steps 4 and 5 together, compactly, with the area 9/2, and drops the step-by-step rhythm (no '¿Siguiente paso o te lo explico mejor?').

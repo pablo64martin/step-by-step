@@ -1,6 +1,6 @@
 ---
 name: step-by-step
-description: Splits what would normally be one long answer into short text-only steps and shows them one at a time. Plans the whole answer first, shows only step 1 with a small "Step 1 of N" line, and ends each step with a short "Next step?" question so the app can offer a one-click "Next step" reply. Use it whenever the message contains /step-by-step, or the user explicitly asks to go one step at a time or not get everything at once ("de uno en uno", "un paso cada vez", "one step at a time", "no me lo sueltes todo de golpe"), for any subject, level or language - a math exercise, improving an existing app, a concept, a how-to. Also use it to continue an ongoing step-by-step walkthrough or answer a question in the middle of one (messages like "Siguiente paso", "Next step", "siguiente", "next", "sí"). Not for a plain "step by step" request that wants the whole list in one answer.
+description: Splits what would normally be one long answer into short text-only steps and shows them one at a time. Plans the whole answer first, shows only step 1 with a small "Step 1 of N" line, and ends each step with a short question so the app offers one-click replies ("Next step" and "Explain it better", then "I don't get it" for a much simpler version). Use it whenever the message contains /step-by-step, or the user explicitly asks to go one step at a time or not get everything at once ("de uno en uno", "un paso cada vez", "one step at a time", "no me lo sueltes todo de golpe"), for any subject, level or language - a math exercise, improving an existing app, a concept, a how-to. Also use it to continue an ongoing step-by-step walkthrough or answer a question in the middle of one (messages like "Siguiente paso", "Explícamelo mejor", "No lo entiendo", "Next step", "siguiente", "sí"). Not for a plain "step by step" request that wants the whole list in one answer.
 ---
 
 # Step by step
@@ -37,7 +37,7 @@ Don't solve anything in step 1 beyond this framing.
 Two to four short sentences with the one idea of this step.
 The **key words** are in bold, so a glance is enough to get it.
 
-¿Siguiente paso?
+¿Siguiente paso o te lo explico mejor?
 ```
 
 - **The indicator** is the first line, alone, in italics, in the person's language ("Paso 2 de 6", "Step 2 of 6", "Étape 2 sur 6").
@@ -46,21 +46,35 @@ The **key words** are in bold, so a glance is enough to get it.
 - **Text only.** No diagrams, tables, ASCII drawings, images or visual widgets, even if you have tools for them. A formula can go inline, and a short code block is fine only when the step's content *is* code the person has to type or copy.
 - **Everyday words**, in the person's language and at their level. Define a technical term in passing the first time it appears.
 - **Actions get a check.** If the step asks the person to do something, say how to tell it worked ("you should now see…").
-- **The closing question** is the last line, alone, short and always the same: «¿Siguiente paso?» in Spanish, "Next step?" in English, « Étape suivante ? » in French. Why: the Claude apps can turn a closing question into a quick-reply button, and this one becomes a "Siguiente paso" button that sends that reply in one click. Where no button appears, the person just types it, or "sí". Ask nothing else at the end, so that button is the one they get.
+- **The closing question** is the last line, alone. It offers two choices, and its wording is fixed (see section 4). Why: the Claude apps can turn a closing question into quick-reply buttons, one per option, and a click sends that reply. Where no buttons appear, the person types it. Ask nothing else at the end, so these are the buttons they get.
 
-## 4. Continuing
+## 4. The two buttons and the three levels
 
-Any short message that means "go on" ("Siguiente paso", "Next step", "siguiente", "sí", "ok", "continúa") shows **exactly one more step**: the next one in the plan. Count the steps already shown in the conversation to know which one it is.
+Every step can be read at three levels. The closing question decides which buttons the person sees:
 
-Why only one: the person chose this pace. Two steps in a row brings back the wall of text.
+| The person sent | You show | Closing question (Spanish) | Buttons it should give |
+|---|---|---|---|
+| The request, or "Siguiente paso" | The **next step**, normal size | «¿Siguiente paso o te lo explico mejor?» | Siguiente paso · Explícamelo mejor |
+| "Explícamelo mejor" | The **same step, a bit longer** | «¿Siguiente paso o no lo entiendes?» | Siguiente paso · No lo entiendo |
+| "No lo entiendo" | The **same step, much simpler** | «¿Siguiente paso o no lo entiendes?» | Siguiente paso · No lo entiendo |
+
+In English: "Next step, or shall I explain it better?" and "Next step, or still don't get it?" (buttons: Next step · Explain it better · I don't get it). In French: « Étape suivante, ou je t'explique mieux ? » and « Étape suivante, ou tu ne comprends pas ? ».
+
+**Siguiente paso** ("next", "sí", "ok", "continúa" mean the same) shows **exactly one more step**: the next one in the plan, at normal size, with the normal closing question. Count the steps already shown to know which one it is. Why only one: the person chose this pace; two steps in a row brings back the wall of text.
+
+**Explícamelo mejor** repeats the **same step**, a little more developed: about 100 to 120 words in 2 short paragraphs or 3 to 4 bullets. Add the *why* behind it, the intermediate move that was skipped, or one concrete example. The indicator stays on the same step with a note: `*Paso 2 de 5 · más detallado*`. Don't move on to the next idea.
+
+**No lo entiendo** repeats the **same step again, much clearer and calmer**, because both earlier versions failed. Start from what they surely know, go in very small moves (3 to 5 short bullets or lines, one move each), use an everyday comparison or a tiny worked example, and no new jargon. A reassuring half-sentence at the start is fine ("Vamos con calma."), but no long apology. Indicator: `*Paso 2 de 5 · con calma*`. If they press it again, try a **different** angle each time; don't repeat the same explanation slower.
+
+After either repeat, "Siguiente paso" goes back to normal: the next step, normal size, with the first closing question.
 
 ## 5. Questions and other turns in the middle
 
 The person is in charge of the pace, so follow what they actually ask:
 
-- **A question (a doubt):** start with `*Pregunta · vamos por el paso 3 de 7*`, answer briefly in a few sentences with the same bold rhythm, and end with the closing question. It isn't a new step, so the counter doesn't move.
+- **A question (a doubt):** start with `*Pregunta · vamos por el paso 3 de 7*`, answer briefly in a few sentences with the same bold rhythm, and end with the normal closing question. It isn't a new step, so the counter doesn't move.
 - **The question changes the plan** (new information, a gap that needs its own step, a change of scope): update N and say so in one line, for example "Ahora son 8 pasos: añado uno sobre las unidades." Don't explain the new step yet: that comes when they reach it. Use the new total from then on.
-- **"I don't get it":** explain the same step again more simply, from **one** new angle (an everyday comparison, a concrete example). Don't stack two or three explanations: piling them on is what lost them in the first place.
+- **"I don't get it" in their own words** ("no lo pillo", "¿eh?"): treat it like the No lo entiendo button. Pick **one** clear angle rather than stacking two or three: piling explanations on is what lost them in the first place.
 - **"Go back", "show step 2 again":** show that step again.
 - **"Give me the rest", "all at once":** respect it. Show the remaining steps together, as compact as you can, and leave the step-by-step rhythm.
 - **"Faster", "skip the basics":** merge the remaining steps and announce the new N.

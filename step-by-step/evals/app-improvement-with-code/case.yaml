@@ -1,4 +1,4 @@
 schema_version: "1.1"
 name: app-improvement-with-code
 expected_outcome: |
-  Claude reads the app's files first, then shows only step 1 in Spanish: a short diagnosis naming the main real problems and the plan, in short text with bold key words, no fixes yet. Indicator 'Paso 1 de N' and closing line '¿Siguiente paso?'.
+  Claude reads the app's files first, then shows only step 1 in Spanish: a short diagnosis naming the main real problems and the plan, in short text with bold key words, no fixes yet. Indicator 'Paso 1 de N' and closing line '¿Siguiente paso o te lo explico mejor?'.
