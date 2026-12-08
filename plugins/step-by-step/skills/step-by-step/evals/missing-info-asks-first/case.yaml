@@ -1,4 +1,4 @@
 schema_version: "1.1"
 name: missing-info-asks-first
 expected_outcome: |
-  Before step 1 Claude asks 1 to 3 short questions about the app (what it is, what bothers them, access to the code), with no indicator and no '¿Siguiente paso o te lo explico mejor?'.
+  Before step 1 Claude asks 1 to 3 short questions about the app (what it is, what bothers them, access to the code), with no indicator.

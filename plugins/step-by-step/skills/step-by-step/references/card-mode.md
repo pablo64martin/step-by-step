@@ -2,7 +2,7 @@
 
 In Cowork and the normal Claude chat, quick-reply buttons don't appear and a click inside a visual can't send a message. So there the walkthrough lives inside **one card** that already holds every step in its three versions, and the buttons just switch what the card shows. Nothing is sent to the chat, so it works there.
 
-Use this mode when SKILL.md section 7 picks it: you have the visual tool (`show_widget`) and your instructions don't say the app draws reply buttons from a closing question.
+Use this mode when SKILL.md section 7 picks it: you have the visual tool (`show_widget`) and you're not in the Claude desktop app's Code tab.
 
 ## Before writing the card
 

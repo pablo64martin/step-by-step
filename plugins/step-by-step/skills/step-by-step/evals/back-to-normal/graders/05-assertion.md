@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-The last line is '¿Siguiente paso o te lo explico mejor?' on its own.
+The reply ends with the step's content: there is no closing question or invitation to continue (such as '¿Siguiente paso…?' or 'Next step?').

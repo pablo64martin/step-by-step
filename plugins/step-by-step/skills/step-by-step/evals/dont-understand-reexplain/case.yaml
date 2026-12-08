@@ -1,4 +1,4 @@
 schema_version: "1.1"
 name: dont-understand-reexplain
 expected_outcome: |
-  Claude explains step 2 (distance changes only ~3%) again more simply from one new angle, keeps the counter at step 2 of 5 and ends with '¿Siguiente paso o no lo entiendes?'.
+  Claude explains step 2 (distance changes only ~3%) again more simply from one new angle, keeps the counter at step 2 of 5. No closing question.

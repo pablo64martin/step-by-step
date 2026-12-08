@@ -1,4 +1,4 @@
 schema_version: "1.1"
 name: back-to-normal
 expected_outcome: |
-  After the calm re-explanation, 'Siguiente paso' shows step 3 of 5 at normal size (about 60 words, bold key words), with the indicator '*Paso 3 de 5*' and the normal closing '¿Siguiente paso o te lo explico mejor?'.
+  After the calm re-explanation, 'Siguiente paso' shows step 3 of 5 at normal size (about 60 words, bold key words), with the indicator '*Paso 3 de 5*'. No closing question.

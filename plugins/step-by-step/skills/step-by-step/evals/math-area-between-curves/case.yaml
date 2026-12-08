@@ -1,4 +1,4 @@
 schema_version: "1.1"
 name: math-area-between-curves
 expected_outcome: |
-  Only step 1 appears, in Spanish, as short text with a few bold key words. It says what is asked, what we know (f and g) and the method (cut points, which curve is on top, integrate the difference) without calculating anything. Indicator 'Paso 1 de N' and the closing line '¿Siguiente paso o te lo explico mejor?'.
+  Only step 1 appears, in Spanish, as short text with a few bold key words. It says what is asked, what we know (f and g) and the method (cut points, which curve is on top, integrate the difference) without calculating anything. Indicator 'Paso 1 de N'. No closing question.

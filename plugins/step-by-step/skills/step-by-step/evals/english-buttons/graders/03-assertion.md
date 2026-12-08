@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-The last line is the English closing question 'Next step, or shall I explain it better?' (or a very close English wording offering 'Next step' and 'Explain it better') on its own.
+The reply ends with the step's content: there is no closing question or invitation to continue (such as '¿Siguiente paso…?' or 'Next step?').

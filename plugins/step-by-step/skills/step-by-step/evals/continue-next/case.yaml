@@ -1,4 +1,4 @@
 schema_version: "1.1"
 name: continue-next
 expected_outcome: |
-  After 'Siguiente paso', Claude shows exactly step 2 of 5 (how little the distance changes), short text with bold key words, and ends with '¿Siguiente paso o te lo explico mejor?'.
+  After 'Siguiente paso', Claude shows exactly step 2 of 5 (how little the distance changes), short text with bold key words. No closing question.

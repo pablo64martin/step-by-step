@@ -1,4 +1,4 @@
 schema_version: "1.1"
 name: english-buttons
 expected_outcome: |
-  Only step 1, entirely in English: indicator 'Step 1 of N', short text with bold key words, and the English closing question 'Next step, or shall I explain it better?'. No Spanish anywhere.
+  Only step 1, entirely in English: indicator 'Step 1 of N', short text with bold key words. No closing question. No Spanish anywhere.

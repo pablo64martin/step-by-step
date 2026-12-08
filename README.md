@@ -4,7 +4,7 @@ A skill for Claude and OpenAI Codex that walks the user through any explanation,
 
 - Plans the whole answer first, then shows only step 1 with a small *Step 1 of N* line.
 - Text only: each step is a few short sentences with the key words in **bold**, no diagrams or widgets.
-- Each step ends with a short question that the Claude apps turn into one-click replies: **Next step** or **Explain it better** (a slightly longer version of the same step). After that, the choices are **Next step** or **I don't get it** (a much simpler, calmer version).
+- No question at the end of each step: the person replies **Next step**, **Explain it better** (the same step, a bit longer) or **I don't get it** (a much simpler, calmer version). Where the app can show visuals (Cowork, Claude chat), one card holds every step with white buttons.
 - Questions in the middle get a short answer without advancing; the last step ends with a brief summary.
 - Works for any subject, level and language. Instructions are in English; Claude answers in the user's language.
 
