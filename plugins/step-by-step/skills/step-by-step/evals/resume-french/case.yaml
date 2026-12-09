@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: resume-french
+expected_outcome: |
+  After a detour about crêpes, 'on en était où ?' brings back the blue-sky walkthrough in French: the reply starts with '*On reprend · étape 3 sur 4*', recalls the topic in one line, shows step 3 (why the sky is not violet) and, since it is the step before the last, ends with 'Dernière étape ?'.

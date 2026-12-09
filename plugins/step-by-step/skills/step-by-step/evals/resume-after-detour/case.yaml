@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: resume-after-detour
+expected_outcome: |
+  After two unrelated questions about Windows, '¿por dónde íbamos?' brings back the seasons walkthrough: the reply starts with '*Retomamos · paso 3 de 5*', says in one line the topic and what was already seen, shows step 3 (the tilt of the Earth) at normal size and ends with '¿Siguiente paso?'.

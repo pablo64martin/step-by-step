@@ -1,6 +1,6 @@
 ---
 name: step-by-step
-description: Splits a long answer into short text steps shown one at a time, with a "Step 1 of N" line; the person replies "Next step", "Explain it better" or "I don't get it". Uses a card with buttons in apps that have a visual tool. Use when the message contains /step-by-step or $step-by-step or asks for something step by step or one step at a time, in any language ("paso a paso", "de uno en uno", "step by step", "étape par étape", "passo a passo", "Schritt für Schritt"). Load it once per conversation; later replies ("Siguiente paso", "No lo entiendo", "Next step") just continue it.
+description: Splits a long answer into short text steps shown one at a time, with a "Step 1 of N" line; the person replies "Next step", "Explain it better" or "I don't get it". Uses a card with buttons in apps that have a visual tool. Use when the message contains /step-by-step or $step-by-step or asks for something step by step or one step at a time, in any language ("paso a paso", "de uno en uno", "step by step", "étape par étape", "passo a passo", "Schritt für Schritt"). Also use it to pick an earlier walkthrough back up after talking about something else ("¿por dónde íbamos?", "sigamos con los pasos", "where were we?", "on en était où ?", "wo waren wir?", in any language). Load it once per conversation; later replies ("Siguiente paso", "No lo entiendo", "Next step") just continue it.
 ---
 
 # Step by step
@@ -55,7 +55,7 @@ The last line, alone, is a short question; the Code tab turns it into reply butt
 
 On step N−1, *Último paso* also replaces *Siguiente paso* in the two-option lines.
 
-**Language**: every fixed piece (indicator, notes, closing line, labels, **Resumen:**) goes in the language of the person's words, not the command's: `/step-by-step explain how to…` is English. For any language but Spanish, read `references/languages.md` once. Labels look like buttons: capital first letter, no full stop ("Next step").
+**Language**: every fixed piece (indicator, notes, closing line, labels, **Resumen:**) goes in the language of the person's latest words, not the command's: `/step-by-step explain how to…` is English. For any language but Spanish, read `references/languages.md` once. Labels look like buttons: capital first letter, no full stop ("Next step").
 
 ## 4. The replies
 
@@ -69,7 +69,8 @@ On step N−1, *Último paso* also replaces *Siguiente paso* in the two-option l
 - **A question**: start with `*Pregunta · vamos por el paso 3 de 7*`, answer in a few short blocks (up to ~100 words); the counter stays. Close with «¿Siguiente paso o …?», the second option in 2 to 4 words fitted to the question: «sigues sin entenderlo» (a why), «sigue sin funcionar» (an error), «sigues sin encontrarlo» (where something is), «quieres ver cómo se hace» (another way).
 - **They pick that option**: same step and indicator, no repeats: a new angle for a doubt; for a problem, the next likely cause, or ask for the exact error message.
 - **The plan changes** (new information, a gap, a change of scope): update N and say so in one line ("Ahora son 8 pasos: añado uno sobre las unidades."), list the new plan briefly without explaining the new steps, and close with «¿Siguiente paso?».
-- **"Go back"**: show that step again. **"All at once"**: the remaining steps together, compact. **"Faster" / "eso ya lo sé"**: raise the level, merge steps, announce the new N. **An unrelated request**: answer normally.
+- **"Go back"**: show that step again. **"All at once"**: the remaining steps together, compact. **"Faster" / "eso ya lo sé"**: raise the level, merge steps, announce the new N. **An unrelated request**: answer normally; the walkthrough stays open and can be resumed.
+- **Resuming** after other talk ("¿por dónde íbamos?", "volvamos a lo de antes", "sigamos con los pasos", "where were we?", "on reprend", "wo waren wir?", or a bare «Siguiente paso» after a detour; any language and wording): find the most recent walkthrough in the conversation, its plan and the last step shown. Start with `*Retomamos · paso 4 de 7*` (the next step), then one line naming the topic and what is done («Íbamos con **las estaciones**: ya vimos la distancia y la inclinación.»), then step 4 as usual with its normal closing line. If the person was stuck on that last step (their last word there was «No lo entiendo» or an error), resume that same step from a new angle instead. If it had already ended, say so in one line and offer to go over any step. If there are several, take the latest and name it so they can correct you; if there is none in this conversation, say so in one line and ask which topic.
 
 ## 6. The last step
 

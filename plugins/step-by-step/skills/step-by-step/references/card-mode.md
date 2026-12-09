@@ -18,7 +18,7 @@ In Cowork and the Claude chat no reply buttons appear and a click in a visual ca
 - **Before it**, one short line in chat: «Usa los botones de la tarjeta para avanzar a tu ritmo.» Nothing else.
 - **"No lo entiendo" typed in chat** (the card's versions ran out): explain that step again in chat text, clearer and from an angle the card didn't use. Start with `*Paso 3 de 5 · simplificado*` and end with «¿Lo ves ahora? Si no, escribe *sigo sin entenderlo* y lo intento de otra forma.» No limit, a new angle each time.
 - **A question typed in chat**: answer it short in chat text, starting with `*Pregunta*` and ending with «Sigue con la tarjeta cuando quieras.» No new card.
-- **"Dámelo todo"**: every step in chat text, compact, no card. **A plan change**: say it in one line and write a new card from the step they were on.
+- **"Dámelo todo"**: every step in chat text, compact, no card. **A plan change**: say it in one line and write a new card from the step they were on. **Resuming after other talk** ("¿por dónde íbamos?", any language): one line naming the topic, then a new card that opens on the step after the last one they saw.
 
 ## The card
 
