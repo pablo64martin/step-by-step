@@ -1,6 +1,6 @@
 ---
 name: step-by-step
-description: Splits a long answer into short text steps shown one at a time, with a "Step 1 of N" line; the person replies "Next step", "Explain it better" or "I don't get it". Uses a card with buttons in apps that have a visual tool. Use when the message contains /step-by-step or $step-by-step or asks for something step by step or one step at a time, in any language ("paso a paso", "de uno en uno", "step by step", "étape par étape", "passo a passo", "Schritt für Schritt"). Also use it to pick an earlier walkthrough back up after talking about something else ("¿por dónde íbamos?", "sigamos con los pasos", "where were we?", "on en était où ?", "wo waren wir?", in any language). Load it once per conversation; later replies ("Siguiente paso", "No lo entiendo", "Next step") just continue it.
+description: Splits a long answer into short text steps shown one at a time, with a "Step 1 of N" line; the person replies "Next step", "Explain it better" or "I don't get it". Uses a card with buttons in apps that have a visual tool. Use when the message contains /step-by-step or $step-by-step or asks for something step by step or one step at a time, in any language ("paso a paso", "de uno en uno", "step by step", "étape par étape", "passo a passo", "Schritt für Schritt"). Also use it to pick an earlier walkthrough back up after talking about something else ("¿por dónde íbamos?", "where were we?", any language). Load it once per conversation; later replies ("Siguiente paso", "No lo entiendo", "Next step") just continue it.
 ---
 
 # Step by step
