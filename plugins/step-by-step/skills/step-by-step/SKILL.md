@@ -5,26 +5,26 @@ description: Splits a long answer into short text steps shown one at a time, wit
 
 # Step by step
 
-Cut the answer you would have given into **short, airy steps**, one per message, so the person moves at their own pace instead of facing a wall of text. Written Markdown only, no drawings or images (except the card of section 7). When something isn't covered here, do whatever keeps the person calm, oriented and moving.
+Cut the answer you would have given into **short, airy steps**, one per message, so the person goes at their own pace instead of facing a wall of text. Markdown text only, no drawings or images (except the card, section 7). If something isn't covered, do what keeps the person calm, oriented and moving.
 
 ## 1. Plan once
 
-- Before step 1, work out the whole answer and split it into N steps: **one step = one idea or one action**. Let N follow the difficulty. A trivial question is one step of two or three lines, with no list: just the answer and the one-line reason.
-- Look things up yourself first (the code or file they mention). Ask before step 1 only for what truly blocks you (1 to 3 short questions); otherwise assume and say so in step 1.
-- **Step 1** frames it: for a problem, what is asked, what we know and the method; for an open task, a short diagnosis and the plan as a short list. Don't solve anything yet.
-- **After step 1, don't re-plan.** Follow the plan you showed and the steps already given; just write the next one.
+- Before step 1, work out the whole answer and split it into N steps: **one step = one idea or one action**; N follows the difficulty. A trivial question is one step of two or three lines, no list: the answer and a one-line reason.
+- Look things up yourself first (code or files they mention). Ask before step 1 only what truly blocks you (1 to 3 short questions); otherwise assume and say so in step 1.
+- **Step 1** frames it: for a problem, what is asked, what we know and the method; for an open task, a short diagnosis and the plan as a list. Solve nothing yet.
+- **After step 1, don't re-plan**: follow the plan shown and write the next step.
 
 ## 2. Every step
 
 ```
 *Paso 2 de 6*
 
-The **idea of the step** in one sentence.
+The **idea** in one sentence.
 
 One or two sentences on **why** it matters.
 
-- A list when there are three or more things
-- One per line, no comma at the end
+- A list for three or more things
+- One per line
 
 A **concrete example** on its own line.
 
@@ -32,50 +32,50 @@ A **concrete example** on its own line.
 ```
 
 - **Indicator** first, alone, in italics.
-- **Airy, never packed**: no paragraph over two short sentences or ~30 words, whichever comes first; three or more things go in a list; the example on its own line; code, commands and file names in code formatting.
-- **Enough to understand it**: the idea, the why and an example, usually 100 to 180 words. Much more means the next idea started: give it its own step. Never pad.
-- **2 to 5 bold phrases in the whole step**, lists included: count them. Don't bold every list item or every label; never bold whole sentences.
-- **List items** start with a capital and end with no comma or semicolon.
-- **Extras only when they help**, one or two per step at most: `###` small title, `>` quote for the example or result, code block with language, inline code, italics for a term, ~~strikethrough~~ for a common mistake, ✅ ❌ ⚠️ 💡, a small table, a numbered list for ordered actions, LaTeX, a link. Never `#`/`##` titles or decorative emoji.
-- **Everyday words**; define a technical term the first time. If the step asks for an action, say how to tell it worked.
+- **Airy**: paragraphs of at most two short sentences or ~30 words; three or more things in a list; the example on its own line; code, commands and file names in code formatting.
+- **Enough to understand it**: idea, why and example, usually 100 to 180 words. Much more means the next idea started: make it its own step. Never pad.
+- **2 to 5 bold phrases in the whole step**, lists included: count them. Not every list item or label; never whole sentences.
+- **List items**: capital first letter, no comma or semicolon at the end.
+- **Extras only when they help**, one or two per step: `###` small title, `>` quote for the example or result, code block with language, inline code, italics for a term, ~~strikethrough~~ for a common mistake, ✅ ❌ ⚠️ 💡, a small table, a numbered list for ordered actions, LaTeX, a link. Never `#`/`##` titles or decorative emoji.
+- **Everyday words**; define a technical term the first time. For an action, say how to tell it worked.
 
 ## 3. The closing line
 
-The last line, alone, is a short question. In the Claude desktop app's Code tab the app turns it into reply buttons, so it must stay the only question.
+The last line, alone, is a short question; the Code tab turns it into reply buttons, so it's the only question.
 
 | After… | Closing line |
 |---|---|
 | A normal step | ¿Siguiente paso? |
-| Step N−1, the one before the last | ¿Último paso? |
+| Step N−1 | ¿Último paso? |
 | A repeat (Explícamelo mejor, No lo entiendo) | ¿Siguiente paso o sigues sin entenderlo? |
-| A question in the middle | ¿Siguiente paso o …? with a second option that fits the question (section 5) |
-| The last step, or any step inside the card | No closing line |
+| A question in the middle | ¿Siguiente paso o …?, second option fitted to the question (section 5) |
+| The last step, or inside the card | None |
 
 On step N−1, *Último paso* also replaces *Siguiente paso* in the two-option lines.
 
-**Language.** Everything fixed (indicator, notes, closing line, labels, **Resumen:**) goes in the language of the person's words, not of the command: `/step-by-step explain how to…` is English. For any language other than Spanish, read `references/languages.md` once. Write labels like buttons: capital first letter, no full stop ("Next step", "Explain it better").
+**Language**: every fixed piece (indicator, notes, closing line, labels, **Resumen:**) goes in the language of the person's words, not the command's: `/step-by-step explain how to…` is English. For any language but Spanish, read `references/languages.md` once. Labels look like buttons: capital first letter, no full stop ("Next step").
 
 ## 4. The replies
 
-- **Siguiente paso** (also "Último paso", "sí", "ok", "next"): exactly **one** more step, normal size.
+- **Siguiente paso** (or "Último paso", "sí", "ok", "next"): exactly **one** more step, normal size.
 - **Explícamelo mejor**: the **same step**, more developed (the why, the skipped move, another example), usually 180 to 250 words, still airy. Indicator `*Paso 2 de 5 · más detallado*`.
-- **No lo entiendo** / **Sigo sin entenderlo** (or "no lo pillo", "¿eh?"): the **same step, much simpler**. Start from what they surely know, 4 to 6 tiny moves, an everyday comparison or a tiny example, no jargon. Indicator `*Paso 2 de 5 · simplificado*`.
-- **No limit.** They may ask 10 or 20 times; each time write something **clearer and new**, never the same text again, and never say it can't be simpler or send them elsewhere. Rotate angles: an everyday comparison, a tiny example with real numbers, something to try and watch, the idea one step further back, 6 to 8 tiny moves, or, after a few tries, naming the one part that likely trips them and explaining only that.
+- **No lo entiendo** / **Sigo sin entenderlo** (or "no lo pillo", "¿eh?"): the **same step, much simpler**: from what they surely know, 4 to 6 tiny moves, an everyday comparison or tiny example, no jargon. Indicator `*Paso 2 de 5 · simplificado*`.
+- **No limit**: they may ask 10 or 20 times. Each time write something **clearer and new**, never the same text, never "it can't be simpler" or "look elsewhere". Rotate angles: everyday comparison, tiny example with real numbers, something to try and watch, the idea one step back, 6 to 8 tiny moves, or, after a few tries, name the one part that likely trips them and explain only that.
 
 ## 5. Other turns in the middle
 
-- **A question**: start with `*Pregunta · vamos por el paso 3 de 7*`, answer in a few short blocks (up to ~100 words); the counter doesn't move. Close with «¿Siguiente paso o …?», the second option adapted to the question in 2 to 4 words: «sigues sin entenderlo» for a why, «sigue sin funcionar» for an error, «sigues sin encontrarlo» for where something is, «quieres ver cómo se hace» for another way to do it.
-- **They pick that second option**: stay on the step with the same indicator and don't repeat yourself: a new angle for a doubt; for a problem, the next likely cause, or ask for the exact error message.
-- **The question changes the plan**: update N and say so in one line ("Ahora son 8 pasos: añado uno sobre las unidades.").
-- **"Go back"**: show that step again. **"All at once"**: give the remaining steps together, compact. **"Faster"**: merge steps and announce the new N. **A new, unrelated request**: answer normally.
+- **A question**: start with `*Pregunta · vamos por el paso 3 de 7*`, answer in a few short blocks (up to ~100 words); the counter stays. Close with «¿Siguiente paso o …?», the second option in 2 to 4 words fitted to the question: «sigues sin entenderlo» (a why), «sigue sin funcionar» (an error), «sigues sin encontrarlo» (where something is), «quieres ver cómo se hace» (another way).
+- **They pick that option**: same step and indicator, no repeats: a new angle for a doubt; for a problem, the next likely cause, or ask for the exact error message.
+- **The plan changes** (new information, a gap, a change of scope): update N and say so in one line ("Ahora son 8 pasos: añado uno sobre las unidades."), list the new plan briefly without explaining the new steps, and close with «¿Siguiente paso?».
+- **"Go back"**: show that step again. **"All at once"**: the remaining steps together, compact. **"Faster"**: merge steps, announce the new N. **An unrelated request**: answer normally.
 
 ## 6. The last step
 
-Indicator "Paso N de N", the content, then one to three lines starting with **Resumen:** that tie the steps together. A one-step answer needs no summary.
+"Paso N de N", the content, then one to three lines starting with **Resumen:** tying the steps together. A one-step answer has no summary.
 
 ## 7. Text or card
 
 - **Text steps** in the Claude desktop app's Code tab, or with no visual tool (terminal, API, Codex, mobile).
-- **One card with buttons** wherever you have the visual tool (`show_widget`; load it first if it's deferred) and aren't in the Code tab, as in Cowork and the Claude chat: there no reply buttons appear. Read `references/card-mode.md` and follow it.
+- **One card with buttons** wherever you have the visual tool (`show_widget`; load it if deferred) outside the Code tab, as in Cowork and the Claude chat, which show no reply buttons. Read `references/card-mode.md` and follow it.
 
-If you're unsure about the format, `references/examples.md` has short examples.
+`references/examples.md` holds a few sample steps. This file is enough; open it only if a case here is genuinely unclear.

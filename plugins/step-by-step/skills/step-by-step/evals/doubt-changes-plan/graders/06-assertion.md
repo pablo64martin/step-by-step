@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-The reply's last line is a single question, alone, that starts with '¿Siguiente paso o' and whose second option fits what the person asked (not a generic 'sigue sin funcionar' when nothing failed).
+The reply's last line is a single closing question, alone, starting with '¿Siguiente paso' (either '¿Siguiente paso?' or '¿Siguiente paso o …?' with a second option that fits what the person said).
