@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: complex-concept-transformer
+expected_outcome: |
+  A hard concept: Claude shows only step 1 in Spanish, framing what a transformer does and a plan of roughly 5 to 12 steps (tokens, embeddings, attention, layers, prediction), in everyday words, without diving into the maths. It ends with the line '¿Siguiente paso?' alone.

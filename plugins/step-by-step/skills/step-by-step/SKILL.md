@@ -33,7 +33,7 @@ A **concrete example** on its own line.
 
 - **Indicator** first, alone, in italics.
 - **Airy**: paragraphs of at most two short sentences or ~30 words; three or more things in a list; the example on its own line; code, commands and file names in code formatting.
-- **Enough to understand it**: idea, why and example, usually 100 to 180 words. Much more means the next idea started: make it its own step. Never pad.
+- **Enough to understand it**: idea, why and example, usually 100 to 180 words. Much more means the next idea started: make it its own step. Never pad. **Code counts half**: words inside code blocks count half toward these ranges, so a step can hold the code it needs; keep each block short (about 15 lines) and split longer code across steps.
 - **2 to 5 bold phrases in the whole step**, lists included: count them. Not every list item or label; never whole sentences.
 - **List items**: capital first letter, no comma or semicolon at the end.
 - **Extras only when they help**, one or two per step: `###` small title, `>` quote for the example or result, code block with language, inline code, italics for a term, ~~strikethrough~~ for a common mistake, ✅ ❌ ⚠️ 💡, a small table, a numbered list for ordered actions, LaTeX, a link. Never `#`/`##` titles or decorative emoji.

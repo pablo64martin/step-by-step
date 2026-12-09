@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: big-project-database
+expected_outcome: |
+  A large open task: Claude either asks 1 to 3 short blocking questions, or shows only step 1 in Spanish with the main assumptions stated and a plan (entities, relations, keys and indexes, scaling such as replicas or partitioning, backups), without writing the schema yet. A step ends with '¿Siguiente paso?'.

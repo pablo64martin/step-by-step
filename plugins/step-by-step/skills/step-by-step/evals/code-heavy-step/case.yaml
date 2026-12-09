@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: code-heavy-step
+expected_outcome: |
+  Step 5 of 6: receiving new tasks with a POST route (express.json(), req.body, push, status 201), with the code in a code block and a way to test it. The prose stays airy and under about 180 words not counting code, the code block is about 15 lines or fewer, and since step 5 is the one before the last it ends with '¿Último paso?'.

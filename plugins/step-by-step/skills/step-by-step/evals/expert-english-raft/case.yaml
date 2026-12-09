@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: expert-english-raft
+expected_outcome: |
+  An expert asking in English: Claude shows only step 1 in English at the reader's level (no explaining what a server or a database is), framing Raft's goal and a plan that includes the edge cases (split votes, stale leaders, log conflicts, commit rules). It ends with 'Next step?'.

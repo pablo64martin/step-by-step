@@ -45,5 +45,5 @@ This repository is a plugin marketplace with one plugin, `step-by-step`, that bu
 - `plugins/step-by-step/skills/step-by-step/agents/openai.yaml` – display name for Codex
 - `plugins/step-by-step/skills/step-by-step/references/card-mode.md` – the one-card mode with buttons, used where the app shows no reply buttons (Cowork, Claude chat)
 - `plugins/step-by-step/skills/step-by-step/references/languages.md` – the fixed labels in English, French, Portuguese, German and Italian, read only for those languages
-- `plugins/step-by-step/skills/step-by-step/evals/` – 23 test cases (runnable with `claude plugin eval`)
+- `plugins/step-by-step/skills/step-by-step/evals/` – 27 test cases (runnable with `claude plugin eval`)
 - `step-by-step.skill` – packaged skill for manual upload
