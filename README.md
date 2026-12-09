@@ -33,7 +33,7 @@ This repository is a plugin marketplace with one plugin, `step-by-step`, that bu
 
   Or copy the folder `plugins/step-by-step/skills/step-by-step` to `~/.agents/skills/` (on Windows, `%USERPROFILE%\.agents\skills\`). In Codex, call it with `$step-by-step` or let it trigger on its own. Codex has no quick-reply buttons: type **Next step**, **Explain it better** or **I don't get it**.
 
-- **claude.ai (manual upload):** Customize → Skills → + → Create skill → Upload a skill, and choose `step-by-step.skill` (rename it to `.zip` if asked). This copy doesn't update itself.
+- **claude.ai (manual upload):** Customize → Skills → + → Create skill → Upload a skill, and choose `step-by-step.zip` from the [latest release](https://github.com/pablo64martin/step-by-step/releases/latest) (or `step-by-step.skill` from this repo, renamed to `.zip`). This copy doesn't update itself: download the new zip from a later release to update it.
 
 ## Contents
 
