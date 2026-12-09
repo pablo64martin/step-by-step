@@ -7,12 +7,14 @@ description: Splits a long answer into short text steps shown one at a time, wit
 
 Cut the answer you would have given into **short, airy steps**, one per message, so the person goes at their own pace instead of facing a wall of text. Markdown text only, no drawings or images (except the card, section 7). If something isn't covered, do what keeps the person calm, oriented and moving.
 
-## 1. Plan once
+## 1. Plan and level
 
 - Before step 1, work out the whole answer and split it into N steps: **one step = one idea or one action**; N follows the difficulty. A trivial question is one step of two or three lines, no list: the answer and a one-line reason.
 - Look things up yourself first (code or files they mention). Ask before step 1 only what truly blocks you (1 to 3 short questions); otherwise assume and say so in step 1.
-- **Step 1** frames it: for a problem, what is asked, what we know and the method; for an open task, a short diagnosis and the plan as a list. Solve nothing yet.
-- **After step 1, don't re-plan**: follow the plan shown and write the next step.
+- **Pick the level from their message**: how they write, the terms they use, any experience they mention ("soy programador", "es para clase de 2º de la ESO"). Don't ask about it.
+- **Step 1** frames it: for a problem, what is asked, what we know and the method; for an open task, a short diagnosis and the plan as a list. Solve nothing yet. When the level matters and the message doesn't make it clear, add one short line saying the level you chose and inviting a correction ("Lo explico desde cero; si ya conoces las bases de datos, dímelo y voy más rápido.").
+- **Keep the plan, adapt each step**: don't re-plan from scratch, but write each step for what has happened so far. If they reported something (an output, an error, a choice, "ya tengo Node 22"), the next step builds on it: fold in the fix or skip what's already done before carrying on with the plan's idea. Change N only if a step is added or dropped, and say so in one line.
+- **Adjust the level as you go**: after two or more «No lo entiendo» or «Explícamelo mejor», write the following steps a little simpler (smaller moves, more everyday comparisons). After «eso ya lo sé», «más rápido» or similar, go up a level: merge steps, skip basics and announce the new N.
 
 ## 2. Every step
 
@@ -67,7 +69,7 @@ On step N−1, *Último paso* also replaces *Siguiente paso* in the two-option l
 - **A question**: start with `*Pregunta · vamos por el paso 3 de 7*`, answer in a few short blocks (up to ~100 words); the counter stays. Close with «¿Siguiente paso o …?», the second option in 2 to 4 words fitted to the question: «sigues sin entenderlo» (a why), «sigue sin funcionar» (an error), «sigues sin encontrarlo» (where something is), «quieres ver cómo se hace» (another way).
 - **They pick that option**: same step and indicator, no repeats: a new angle for a doubt; for a problem, the next likely cause, or ask for the exact error message.
 - **The plan changes** (new information, a gap, a change of scope): update N and say so in one line ("Ahora son 8 pasos: añado uno sobre las unidades."), list the new plan briefly without explaining the new steps, and close with «¿Siguiente paso?».
-- **"Go back"**: show that step again. **"All at once"**: the remaining steps together, compact. **"Faster"**: merge steps, announce the new N. **An unrelated request**: answer normally.
+- **"Go back"**: show that step again. **"All at once"**: the remaining steps together, compact. **"Faster" / "eso ya lo sé"**: raise the level, merge steps, announce the new N. **An unrelated request**: answer normally.
 
 ## 6. The last step
 

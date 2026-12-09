@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: level-line-step1
+expected_outcome: |
+  The message gives no hint of the person's level, so step 1 (in Spanish) includes one short line saying which level Claude chose and inviting a correction, then the framing and plan, ending with '¿Siguiente paso?'.

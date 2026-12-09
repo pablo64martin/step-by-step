@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: simpler-after-struggles
+expected_outcome: |
+  The person needed three extra tries on step 2, so step 3 (the tilt of the axis) is written a little simpler than usual: small moves, an everyday comparison, no unexplained terms, normal indicator '*Paso 3 de 5*', ending with '¿Siguiente paso?'.
