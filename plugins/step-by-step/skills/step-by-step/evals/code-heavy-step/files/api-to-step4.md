@@ -1,6 +1,6 @@
 # Conversation so far (Claude desktop app, Code tab)
 
-**User:** explícame paso a paso cómo crear una API con Node y Express
+**User:** /step-by-step explícame paso a paso cómo crear una API con Node y Express
 
 **Assistant:** *(steps 1 to 3 of 6: what an API is and the plan; the project with `npm init -y` and `npm install express`; a server in `index.js` with `app.get('/')` answering «Hola» and `app.listen(3000)`)*
 

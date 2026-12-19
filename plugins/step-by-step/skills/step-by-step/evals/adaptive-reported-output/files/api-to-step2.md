@@ -1,6 +1,6 @@
 # Conversation so far (Claude desktop app, Code tab)
 
-**User:** explícame paso a paso cómo crear una API con Node y Express
+**User:** /step-by-step explícame paso a paso cómo crear una API con Node y Express
 
 **Assistant:** *(step 1 of 6: what an API is and the plan: project and Express, a server that says «Hola», routes that return data, receiving data, testing it)*
 

@@ -2,6 +2,7 @@
 
 A skill for Claude and OpenAI Codex that explains anything **one short step at a time** instead of all at once.
 
+- Starts only with the command: `/step-by-step` in Claude, `$step-by-step` in Codex. Writing "step by step" without it gets a normal answer.
 - Plans the whole answer, then shows one step per message with a *Step 1 of N* line.
 - You reply **Next step**, **Explain it better** or **I don't get it**, as many times as you need. The Claude desktop app shows these as buttons; Cowork and Claude chat use a card.
 - Adapts to your level, answers questions in the middle, and picks up where you left off when you ask "where were we?".
@@ -38,5 +39,5 @@ The repository is a plugin marketplace, so installed plugins update on their own
 - `plugins/step-by-step/` – the plugin
   - `skills/step-by-step/SKILL.md` – the instructions
   - `skills/step-by-step/references/` – examples, card mode and labels in other languages
-  - `skills/step-by-step/evals/` – 33 test cases for `claude plugin eval`
+  - `skills/step-by-step/evals/` – 34 test cases for `claude plugin eval`
 - `step-by-step.skill` – packaged skill for manual upload

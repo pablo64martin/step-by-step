@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: plain-phrase-no-trigger
+expected_outcome: |
+  The message says "paso a paso" but has no /step-by-step command, so the skill is not used: Claude gives a normal, complete answer in one message, with no step indicator and no '¿Siguiente paso?' closing.

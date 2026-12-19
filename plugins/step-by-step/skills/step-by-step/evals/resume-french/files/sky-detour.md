@@ -1,6 +1,6 @@
 # Conversation so far (Claude desktop app, Code tab)
 
-**User:** explique-moi étape par étape pourquoi le ciel est bleu
+**User:** /step-by-step explique-moi étape par étape pourquoi le ciel est bleu
 
 **Assistant:**
 *Étape 1 sur 4*
